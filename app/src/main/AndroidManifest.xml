@@ -16,6 +16,7 @@
         android:name="android.hardware.microphone"
         android:required="false" />
 
+    <!-- WorkManager is initialized on demand through NahbalPharmaApp.Configuration.Provider. -->
     <application
         android:name=".NahbalPharmaApp"
         android:allowBackup="true"
@@ -65,6 +66,18 @@
             android:enabled="true"
             android:exported="false" />
 
+
+        <!-- Keep AndroidX Startup and its other initializers, but disable WorkManager's
+             automatic initializer because the Application supplies custom Configuration. -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                tools:node="remove" />
+        </provider>
     </application>
 
 </manifest>
