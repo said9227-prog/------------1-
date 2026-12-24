@@ -1,0 +1,6 @@
+{
+  "name": "نهبل فارما",
+  "description": "نظام نهبل فارما الاحترافي لإدارة الأصناف الدوائية والموردين والمخزون والوسائط ومراقبة تواريخ انتهاء الصلاحية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

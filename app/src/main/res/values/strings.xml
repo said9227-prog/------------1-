@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">نهبل فارما</string>
+    <string name="app_brand_en">NAHBAL PHARMA</string>
+    <string name="channel_expiry_alerts_name">تنبيهات انتهاء الصلاحية</string>
+    <string name="channel_expiry_alerts_desc">إشعارات الأصناف الدوائية القريبة من انتهاء الصلاحية أو المنتهية</string>
+    <string name="channel_monitor_status_name">حالة مراقبة المخزون</string>
+    <string name="channel_monitor_status_desc">إشعار اختياري يعرض حالة مراقبة صلاحية الأصناف وعددها</string>
+</resources>

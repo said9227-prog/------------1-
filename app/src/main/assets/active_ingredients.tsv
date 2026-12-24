@@ -1,0 +1,1775 @@
+name_en	name_ar	is_compound	components	aliases
+Amoxicillin	أموكسيسيلين	0		Amoxycillin,اموكسيسيلين,اموكسسلين,أموكسسلين
+Amoxicillin + Clavulanic Acid	أموكسيسيلين + حمض الكلافولانيك	1	Amoxicillin|Clavulanic Acid	Co-amoxiclav,Augmentin,Amoxiclav,كو أموكسيكلاف,أوغمنتين,اوجمنتين,اموكسيكلاف
+Ampicillin	أمبيسيلين	0		امبيسيلين,أمبيسلين,امبيسلين
+Ampicillin + Sulbactam	أمبيسيلين + سولباكتام	1	Ampicillin|Sulbactam	Unasyn,امبيسيلين سولباكتام,يوناسين
+Ampicillin + Cloxacillin	أمبيسيلين + كلوكساسيلين	1	Ampicillin|Cloxacillin	Ampiclox,أمبيكلوكس,امبيكلوكس
+Benzathine Benzylpenicillin	بنزاثين بنزيل بنسلين	0		Benzathine Penicillin G,بنسلين طويل المفعول,بنزاثين بنسلين
+Benzylpenicillin	بنزيل بنسلين	0		Penicillin G,بنسلين جي,بنسيلين ج
+Phenoxymethylpenicillin	فينوكسي ميثيل بنسلين	0		Penicillin V,بنسلين في,بنسيلين ف
+Procaine Benzylpenicillin	بروكاين بنزيل بنسلين	0		Procaine Penicillin,بروكاين بنسلين
+Cloxacillin	كلوكساسيلين	0		كلوكساسلين,كلوكساسيلين
+Flucloxacillin	فلوكلوكساسيلين	0		فلوكلوكساسلين
+Dicloxacillin	ديكلوكساسيلين	0		دكلوكساسيلين
+Oxacillin	أوكساسيلين	0		اوكساسيلين
+Piperacillin	بيبيراسيلين	0		ببيراسيلين
+Piperacillin + Tazobactam	بيبيراسيلين + تازوباكتام	1	Piperacillin|Tazobactam	Tazocin,تازوسين,بيبيراسيلين تازوباكتام
+Ticarcillin + Clavulanic Acid	تيكارسيلين + حمض الكلافولانيك	1	Ticarcillin|Clavulanic Acid	Timentin,تيمينتين
+Ceftriaxone	سيفترياكسون	0		Rocephin,سفترياكسون,سفتركسون,سيفتراياكسون,روسيفين
+Cefixime	سيفيكسيم	0		Suprax,سفيكسيم,سيفيكسيم,سفتكسيم,سفتيكسيم,سوبراكس
+Cefuroxime	سيفوروكسيم	0		Zinnat,Zinacef,سفوروكسيم,سفتوروكسيم,سيفتوروكسيم,زينات,زيناسيف
+Cefotaxime	سيفوتاكسيم	0		Claforan,سفوتاكسيم,سفتاكسيم,سيفتاكسيم,كلافوران
+Cefalexin	سيفالكسين	0		Cephalexin,Keflex,سفالكسين,سيفاليكسين,سفتالكسين,كيفلكس
+Ceftazidime	سيفتازيديم	0		Fortum,سفتازيديم,فورتوم
+Ceftazidime + Avibactam	سيفتازيديم + أفيباكتام	1	Ceftazidime|Avibactam	Zavicefta,زافيسفتا
+Cefepime	سيفيبيم	0		Maxipime,سفيبيم,ماكسيبيم
+Cefdinir	سيفدينير	0		Omnicef,سفدينير,أومنيسيف
+Cefpodoxime	سيفبودوكسيم	0		Vantin,Orelox,سفبودوكسيم,أوريلوكس
+Cefadroxil	سيفادروكسيل	0		Duricef,سفادروكسيل,ديوريسيف
+Cefazolin	سيفازولين	0		Ancef,سفازولين
+Cefradine	سيفرادين	0		Cephradine,Velosef,سفرادين,فيلوسيف
+Cefaclor	سيفاكلور	0		Ceclor,سفاكلور,سيكلور
+Cefoperazone	سيفوبيرازون	0		سفوبيرازون
+Cefoperazone + Sulbactam	سيفوبيرازون + سولباكتام	1	Cefoperazone|Sulbactam	Sulperazon,سولبيرازون,سيفوبيرازون سولباكتام
+Cefoxitin	سيفوكسيتين	0		سفوكسيتين
+Cefotetan	سيفوتيتان	0		سفوتيتان
+Cefprozil	سيفبروزيل	0		سفبروزيل
+Ceftaroline	سيفتارولين	0		سفتارولين
+Ceftolozane + Tazobactam	سيفتولوزان + تازوباكتام	1	Ceftolozane|Tazobactam	Zerbaxa
+Cefditoren	سيفديتورين	0		سفديتورين
+Cefetamet	سيفـيتاميت	0		سفيتامييت
+Cefsulodin	سيفسولودين	0		سفسولودين
+Cefamandole	سيفاماندول	0		سفاماندول
+Cefonicid	سيفونيسيد	0		سفونيسيد
+Cefmetazole	سيفميتازول	0		سفميتازول
+Cefpirome	سيفبيروم	0		سفبيروم
+Aztreonam	أزتريونام	0		ازتريونام
+Imipenem + Cilastatin	إيميبينيم + سيلاستاتين	1	Imipenem|Cilastatin	Tienam,ايميبينيم,تيينام
+Meropenem	ميروبينيم	0		Meronem,ميرونيم,ميروبينم
+Ertapenem	إرتابينيم	0		Invanz,ارتابينيم,إيرتابينيم
+Doripenem	دوريبينيم	0		دوريبينم
+Faropenem	فاروبينيم	0		فاروبينم
+Azithromycin	أزيثرومايسين	0		Zithromax,ازيثرومايسين,أزيترومايسين,أزيثرومايسن,زيثروماكس
+Clarithromycin	كلاريثروميسين	0		Klacid,كلاريثرومايسين,كلاريترومايسين,كلاسيد
+Erythromycin	إريثروميسين	0		اريثروميسين,إريثرومايسين,اريثرومايسن
+Roxithromycin	روكسيثروميسين	0		Rulid,روكسيثرومايسين,روليد
+Spiramycin	سبيراميسين	0		Rovamycin,روفاميسين,سبيرامايسين
+Spiramycin + Metronidazole	سبيراميسين + ميترونيدازول	1	Spiramycin|Metronidazole	Rodogyl,رودوجيل
+Josamycin	جوساميسين	0		جوسامايسين
+Fidaxomicin	فيداكسميسين	0		فيـداكسوميسين
+Telithromycin	تيليثروميسين	0		تيليثرومايسين
+Doxycycline	دوكسيسيكلين	0		Vibramycin,دوكسي سيكلين,فبراميسين
+Tetracycline	تتراسيكلين	0		تيتراسيكلين
+Minocycline	مينوسيكلين	0		مينوسكلين
+Oxytetracycline	أوكسي تتراسيكلين	0		اوكسي تتراسيكلين
+Tigecycline	تيجيسيكلين	0		Tygacil,تيجاسيل
+Demeclocycline	ديميكلوسيكلين	0		ديمكلوسيكلين
+Ciprofloxacin	سيبروفلوكساسين	0		Cipro,سيبروفلوكساسن,سبروفلوكساسين,سيبرو
+Levofloxacin	ليفوفلوكساسين	0		Tavanic,ليفوفلوكساسن,تافانيك
+Moxifloxacin	موكسيفلوكساسين	0		Avelox,موكسيفلوكساسن,أفيلوكس
+Ofloxacin	أوفلوكساسين	0		Tarivid,اوفلوكساسين,تاريفيد
+Norfloxacin	نورفلوكساسين	0		Noroxin,نورفلوكساسن
+Gatifloxacin	جاتيفلوكساسين	0		جاتيفلوكساسن
+Gemifloxacin	جيميفلوكساسين	0		Factive,جيميفلوكساسن
+Pefloxacin	بيفلوكساسين	0		بيفلوكساسن
+Lomefloxacin	لوميفلوكساسين	0		لوميفلوكساسن
+Sparfloxacin	سبارفلوكساسين	0		سبارفلوكساسن
+Delafloxacin	ديلافلوكساسين	0		ديلافلوكساسن
+Besifloxacin	بيسيفلوكساسين	0		بيسيفلوكساسن
+Prulifloxacin	بروليفلوكساسين	0		بروليفلوكساسن
+Nalidixic Acid	حمض الناليديكسيك	0		حمض ناليديكسيك
+Gentamicin	جنتاميسين	0		Gentamycin,Garamycin,جنتامايسين,جاراميسين
+Amikacin	أميكاسين	0		Amikin,اميكاسين
+Tobramycin	توبراميسين	0		Tobrex,توبرامايسين,توبريكس
+Streptomycin	ستربتومايسين	0		ستريبتوميسين
+Neomycin	نيوميسين	0		نيومايسين
+Kanamycin	كاناميسين	0		كانامايسين
+Paromomycin	باروموميسين	0		بارومومايسين
+Netilmicin	نيتيلمايسين	0		نيتيلميسين
+Spectinomycin	سبيكتينوميسين	0		سبكتينوميسين
+Vancomycin	فانكومايسين	0		فانكوميسين
+Teicoplanin	تيكوبلانين	0		Targocid,تارجوسيد
+Linezolid	لينيزوليد	0		Zyvox,لينزوليد
+Tedizolid	تيديزوليد	0		تيديزوليد
+Daptomycin	دابتومايسين	0		Cubicin,دابتوميسين
+Colistin	كوليستين	0		Colistimethate,كولستين
+Polymyxin B	بوليميكسين ب	0		بوليميكسين بي
+Fosfomycin	فوسفوميسين	0		Monurol,مونيورول
+Nitrofurantoin	نيتروفورانتوين	0		Uvamin,Macrobid,نيتروفورانتون,يوفامين
+Trimethoprim	تريميثوبريم	0		تريمثوبريم
+Sulfamethoxazole + Trimethoprim	سلفاميثوكسازول + تريميثوبريم	1	Sulfamethoxazole|Trimethoprim	Co-trimoxazole,Bactrim,Septrin,كوتريموكسازول,باكتريم,سبترين
+Sulfadiazine	سلفاديازين	0		سلفا ديازين
+Silver Sulfadiazine	سلفاديازين الفضة	0		Flamazine,Dermazin,درمازين,فلامازين
+Sulfasalazine	سلفاسالازين	0		Salazopyrin,سلفاسالازن,سالازوبيرين
+Sulfadoxine + Pyrimethamine	سلفادوكسين + بيريميثامين	1	Sulfadoxine|Pyrimethamine	Fansidar,فانسيدار
+Clindamycin	كليندامايسين	0		Dalacin,كلينداميسين,دالاسين
+Lincomycin	لينكومايسين	0		Lincocin,لينكوميسين,لينكوسين
+Metronidazole	ميترونيدازول	0		Flagyl,فلاجيل,مترونيدازول
+Tinidazole	تينيدازول	0		Fasigyn,تينيدازول,فاسيجين
+Ornidazole	أورنيدازول	0		اورنيدازول
+Secnidazole	سيكنيدازول	0		Flagentyl,سكنيـدازول
+Rifaximin	ريفاكسيمين	0		Xifaxan,ريفاكسمن
+Rifampicin	ريفامبيسين	0		Rifampin,ريفامبين,ريفامبسين
+Rifabutin	ريفابوتين	0		ريفابوتن
+Isoniazid	أيزونيازيد	0		INH,ايزونيازيد,إيزونيازيد
+Pyrazinamide	بيرازيناميد	0		بيرازينامايد
+Ethambutol	إيثامبوتول	0		ايثامبوتول
+Rifampicin + Isoniazid	ريفامبيسين + أيزونيازيد	1	Rifampicin|Isoniazid	Rifinah
+Rifampicin + Isoniazid + Pyrazinamide + Ethambutol	ريفامبيسين + أيزونيازيد + بيرازيناميد + إيثامبوتول	1	Rifampicin|Isoniazid|Pyrazinamide|Ethambutol	RHZE,4FDC
+Bedaquiline	بيداكويلين	0		بيداكولين
+Delamanid	ديلامانيد	0		ديلامانيد
+Dapsone	دابسون	0		دابسون
+Clofazimine	كلوفازيمين	0		كلوفازمن
+Chloramphenicol	كلورامفينيكول	0		كلورامفينكول
+Fusidic Acid	حمض الفيوسيديك	0		Fucidin,فيوسيدين,فيوسيديك اسيد
+Mupirocin	موبيروسين	0		Bactroban,باكتروبان
+Bacitracin	باسيتراسين	0		باسيتراسن
+Bacitracin + Neomycin	باسيتراسين + نيوميسين	1	Bacitracin|Neomycin	Baneocin,بانيوسين
+Retapamulin	ريتابامولين	0		ريتابامولن
+Ozenoxacin	أوزينوكساسين	0		اوزينوكساسين
+Acyclovir	أسيكلوفير	0		Aciclovir,Zovirax,اسيكلوفير,زوفيراكس
+Valacyclovir	فالاسيكلوفير	0		Valaciclovir,Valtrex,فالتريكس
+Famciclovir	فامسيكلوفير	0		Famvir,فامفير
+Ganciclovir	جانسيكلوفير	0		غانسيكلوفير
+Valganciclovir	فالجانسيكلوفير	0		فالغانسيكلوفير
+Oseltamivir	أوسيلتاميفير	0		Tamiflu,تاميفلو,اوسيلتاميفير
+Zanamivir	زاناميفير	0		زاناميفير
+Favipiravir	فافيبيرافير	0		Avigan,فافيبيرافير
+Remdesivir	ريمديسيفير	0		رميديسيفير
+Molnupiravir	مولنوبيرافير	0		مولنوبيرافير
+Sofosbuvir	سوفوسبوفير	0		Sovaldi,سوفالدي
+Sofosbuvir + Velpatasvir	سوفوسبوفير + فيلباتاسفير	1	Sofosbuvir|Velpatasvir	Epclusa
+Sofosbuvir + Ledipasvir	سوفوسبوفير + ليديباسفير	1	Sofosbuvir|Ledipasvir	Harvoni
+Sofosbuvir + Daclatasvir	سوفوسبوفير + داكلاتاسفير	1	Sofosbuvir|Daclatasvir	سوفوسبوفير داكلاتاسفير
+Daclatasvir	داكلاتاسفير	0		داكلاتاسفير
+Ribavirin	ريبافيرين	0		ريبافيرن
+Tenofovir Disoproxil	تينوفوفير ديسوبروكسيل	0		TDF,تينوفوفير
+Tenofovir Alafenamide	تينوفوفير ألافيناميد	0		TAF,تينوفوفير الافيناميد
+Entecavir	إنتيكافير	0		انتيكافير
+Lamivudine	لاميفودين	0		3TC,لاميفودن
+Emtricitabine	إمتريسيتابين	0		امتريسيتابين
+Zidovudine	زيدوفودين	0		AZT,زيدوفودن
+Abacavir	أباكافير	0		اباكافير
+Efavirenz	إيفافيرينز	0		ايفافيرينز
+Nevirapine	نيفيرابين	0		نيفيرابن
+Dolutegravir	دولوتيجرافير	0		دولوتيغرافير
+Raltegravir	رالتيجرافير	0		رالتيغرافير
+Lopinavir + Ritonavir	لوبينافير + ريتونافير	1	Lopinavir|Ritonavir	Kaletra,كاليترا
+Atazanavir	أتازانافير	0		اتازانافير
+Darunavir	دارونافير	0		دارونافير
+Ritonavir	ريتونافير	0		ريتونافير
+Nirmatrelvir + Ritonavir	نيرماتريلفير + ريتونافير	1	Nirmatrelvir|Ritonavir	Paxlovid,باكسلوفيد
+Fluconazole	فلوكونازول	0		Diflucan,ديفلوكان
+Itraconazole	إيتراكونازول	0		Sporanox,ايتراكونازول,سبورانوكس
+Voriconazole	فوريكونازول	0		Vfend,فوريكونازول
+Posaconazole	بوساكونازول	0		بوساكونازول
+Isavuconazole	إيسافوكونازول	0		ايسافوكونازول
+Ketoconazole	كيتوكونازول	0		Nizoral,نيزورال
+Miconazole	ميكونازول	0		Daktarin,داكتارين
+Clotrimazole	كلوتريمازول	0		Canesten,كانستين
+Econazole	إيكونازول	0		ايكونازول
+Sertaconazole	سيرتاكونازول	0		سيرتاكونازول
+Butoconazole	بوتوكونازول	0		بوتوكونازول
+Tioconazole	تيوكونازول	0		تيوكونازول
+Fenticonazole	فينتيكونازول	0		فينتيكونازول
+Oxiconazole	أوكسيكونازول	0		اوكسيكونازول
+Bifonazole	بيفونازول	0		بيفونازول
+Terbinafine	تيربينافين	0		Lamisil,لاميسيل
+Naftifine	نافتيفين	0		نافتيفن
+Griseofulvin	جريسيوفولفين	0		غريسيوفولفين
+Nystatin	نيستاتين	0		Mycostatin,مايكوستاتين
+Amphotericin B	أمفوتريسين ب	0		امفوتريسين ب
+Caspofungin	كاسبوفونجين	0		كاسبوفنجين
+Micafungin	ميكافونجين	0		ميكافنجين
+Anidulafungin	أنيدولافونجين	0		انيدولافونجين
+Flucytosine	فلوسيتوزين	0		فلوسيتوسين
+Amorolfine	أمورولفين	0		امورولفين
+Ciclopirox	سيكلوبيروكس	0		سيكلوبيروكس
+Tolnaftate	تولنافتات	0		تولنافتات
+Albendazole	ألبيندازول	0		البيـندازول,البيندازول
+Mebendazole	ميبيندازول	0		Vermox,فيرموكس
+Ivermectin	إيفرمكتين	0		ايفرمكتين
+Praziquantel	برازيكوانتيل	0		Biltricide,بيلتريسيد
+Niclosamide	نيكلوساميد	0		نيكلوسامايد
+Pyrantel Pamoate	بيرانتيل باموات	0		بيرانتل باموات
+Levamisole	ليفاميزول	0		ليفاميسول
+Nitazoxanide	نيتازوكسانيد	0		نيتازوكسانايد
+Diethylcarbamazine	ثنائي إيثيل كاربامازين	0		DEC
+Triclabendazole	تريكلابيندازول	0		تريكلابيندازول
+Chloroquine	كلوروكين	0		كلوروكوين
+Hydroxychloroquine	هيدروكسي كلوروكين	0		Plaquenil,بلاكونيل
+Quinine	كينين	0		كوينين
+Artemether + Lumefantrine	أرتيميثر + لوميفانترين	1	Artemether|Lumefantrine	Coartem,كوارتيم,ارتميثر لوميفانترين
+Artesunate	أرتيسونات	0		ارتيسونات
+Artesunate + Mefloquine	أرتيسونات + ميفلوكين	1	Artesunate|Mefloquine	ASMQ
+Artesunate + Amodiaquine	أرتيسونات + أمودياكين	1	Artesunate|Amodiaquine	ASAQ
+Dihydroartemisinin + Piperaquine	دايهيدروأرتيميسينين + بيبيراكين	1	Dihydroartemisinin|Piperaquine	DP
+Mefloquine	ميفلوكين	0		ميفلوكوين
+Primaquine	بريماكين	0		بريماكوين
+Atovaquone + Proguanil	أتوفاكون + بروجوانيل	1	Atovaquone|Proguanil	Malarone
+Sodium Stibogluconate	ستيبوجلوكونات الصوديوم	0		بنتوستام
+Miltefosine	ميلتيفوسين	0		ميلتيفوسن
+Pentamidine	بنتاميدين	0		بنتاميدن
+Permethrin	بيرميثرين	0		بيرمثرين
+Benzyl Benzoate	بنزيل بنزوات	0		بنزيل بنزويت
+Crotamiton	كروتاميتون	0		Eurax
+Malathion	مالاثيون	0		مالاثيون
+Spinosad	سبينوساد	0		سبينوساد
+Bacillus Calmette-Guerin Vaccine	لقاح السل (BCG)	0		BCG,بي سي جي
+Oral Polio Vaccine	لقاح شلل الأطفال الفموي	0		OPV
+Inactivated Polio Vaccine	لقاح شلل الأطفال المعطل	0		IPV
+Pentavalent Vaccine	اللقاح الخماسي	0		DPT-HepB-Hib
+Hepatitis B Vaccine	لقاح التهاب الكبد ب	0		HepB Vaccine
+MMR Vaccine	لقاح الحصبة والنكاف والحصبة الألمانية	0		MMR
+Rotavirus Vaccine	لقاح فيروس الروتا	0		Rotarix,RotaTeq
+Pneumococcal Conjugate Vaccine	لقاح المكورات الرئوية	0		PCV13
+Tetanus Toxoid Vaccine	لقاح الكزاز	0		TT Vaccine
+Tetanus Immunoglobulin	مصل الكزاز المناعي	0		TIG
+Rabies Vaccine	لقاح داء الكلب	0		لقاح السعار
+Rabies Immunoglobulin	مصل داء الكلب المناعي	0		RIG
+Influenza Vaccine	لقاح الإنفلونزا الموسمية	0		لقاح الانفلونزا
+Human Papillomavirus Vaccine	لقاح فيروس الورم الحليمي	0		HPV Vaccine
+Varicella Vaccine	لقاح جدري الماء	0		Chickenpox Vaccine
+Hepatitis A Vaccine	لقاح التهاب الكبد أ	0		HepA Vaccine
+Meningococcal Vaccine	لقاح المكورات السحائية	0		MenACWY
+Typhoid Vaccine	لقاح التيفوئيد	0		لقاح التايفويد
+Cholera Vaccine	لقاح الكوليرا	0		لقاح الكوليرا
+Yellow Fever Vaccine	لقاح الحمى الصفراء	0		لقاح الحمى الصفراء
+Anti-D Immunoglobulin	مصل مضاد D المناعي	0		Rhogam,روجام
+Snake Antivenom	مصل مضاد لسموم الأفاعي	0		مصل الافاعي
+Scorpion Antivenom	مصل مضاد لسموم العقارب	0		مصل العقارب
+Paracetamol	باراسيتامول	0		Acetaminophen,Panadol,بنادول,اسيتامينوفين,باراسيتامول
+Paracetamol + Caffeine	باراسيتامول + كافيين	1	Paracetamol|Caffeine	Panadol Extra,بنادول اكسترا
+Paracetamol + Codeine	باراسيتامول + كودايين	1	Paracetamol|Codeine	Solpadeine,سولبادين
+Paracetamol + Codeine + Caffeine	باراسيتامول + كودايين + كافيين	1	Paracetamol|Codeine|Caffeine	Solpadeine Soluble,سولبادين فوار
+Paracetamol + Tramadol	باراسيتامول + ترامادول	1	Paracetamol|Tramadol	Ultracet,التراسيت
+Paracetamol + Ibuprofen	باراسيتامول + إيبوبروفين	1	Paracetamol|Ibuprofen	Combiflam,كومبيفلام
+Paracetamol + Orphenadrine	باراسيتامول + أورفينادرين	1	Paracetamol|Orphenadrine	Norgesic,نورجيسيك
+Paracetamol + Chlorzoxazone	باراسيتامول + كلورزوكسازون	1	Paracetamol|Chlorzoxazone	Myofen,مايوفين
+Paracetamol + Pseudoephedrine + Chlorpheniramine	باراسيتامول + سودوإيفيدرين + كلورفينيرامين	1	Paracetamol|Pseudoephedrine|Chlorpheniramine	Congestal,كونجستال
+Paracetamol + Diphenhydramine	باراسيتامول + ديفينهيدرامين	1	Paracetamol|Diphenhydramine	Panadol Night,بنادول نايت
+Ibuprofen	إيبوبروفين	0		Brufen,Advil,بروفين,ايبوبروفين,أدفيل
+Diclofenac Sodium	ديكلوفيناك الصوديوم	0		Voltaren,فولتارين,ديكلوفيناك
+Diclofenac Potassium	ديكلوفيناك البوتاسيوم	0		Cataflam,كاتافلام,ديكلوفيناك بوتاسيوم
+Diclofenac + Misoprostol	ديكلوفيناك + ميزوبروستول	1	Diclofenac|Misoprostol	Arthrotec,أرثروتيك
+Naproxen	نابروكسين	0		Naprosyn,نابروكسن,نابروسين
+Ketoprofen	كيتوبروفين	0		Fastum,فاستوم,كيتوبروفن
+Dexketoprofen	ديكسكيتوبروفين	0		Enantyum,دكسكيتوبروفين
+Meloxicam	ميلوكسيكام	0		Mobic,موبيك
+Piroxicam	بيروكسيكام	0		Feldene,فيلدين
+Tenoxicam	تينوكسيكام	0		Tilcotil,تيلكوتيل
+Lornoxicam	لورنوكسيكام	0		Xefo,زيفو
+Indomethacin	إندوميثاسين	0		Indocin,اندوميثاسين
+Mefenamic Acid	حمض الميفيناميك	0		Ponstan,بونستان,ميفيناميك اسيد
+Flurbiprofen	فلوربيبروفين	0		Strepfen,فلورببروفين
+Ketorolac	كيتورولاك	0		Toradol,كيتولاك,تورادول
+Celecoxib	سيليكوكسيب	0		Celebrex,سيليبريكس
+Etoricoxib	إيتوريكوكسيب	0		Arcoxia,اركوكسيا,ايتوريكوكسيب
+Parecoxib	باريكوكسيب	0		Dynastat
+Nimesulide	نيميسوليد	0		نيميسوليد
+Sulindac	سولينداك	0		سولينداك
+Etodolac	إيتودولاك	0		ايتودولاك
+Nabumetone	نابوميتون	0		نابوميتون
+Aspirin	أسبرين	0		Acetylsalicylic Acid,ASA,اسبرين,حمض الأسيتيل ساليسيليك,جوسبرين
+Tramadol	ترامادول	0		Tramal,ترامال
+Morphine	مورفين	0		مورفين
+Fentanyl	فينتانيل	0		فنتانيل
+Oxycodone	أوكسيكودون	0		اوكسيكودون
+Hydromorphone	هيدرومورفون	0		هيدرومورفون
+Pethidine	بيثيدين	0		Meperidine,ميبيريدين
+Codeine	كودايين	0		كوديين
+Buprenorphine	بوبرينورفين	0		بوبرينورفن
+Methadone	ميثادون	0		ميثادون
+Nalbuphine	نالبوفين	0		نالبوفن
+Pentazocine	بنتازوسين	0		بنتازوسن
+Tapentadol	تابينتادول	0		تابينتادول
+Naloxone	نالوكسون	0		نالوكسون
+Naltrexone	نالتريكسون	0		نالتريكسون
+Nefopam	نيفوبام	0		Acupan,أكوبان
+Colchicine	كولشيسين	0		كولشيسن
+Allopurinol	ألوبيورينول	0		Zyloric,الوبيورينول,زيلوريك
+Febuxostat	فيبوكسوستات	0		Uloric,فيبوكسوستات
+Probenecid	بروبينسيد	0		بروبينسيد
+Benzbromarone	بنزبرومارون	0		بنزبرومارون
+Methotrexate	ميثوتريكسات	0		ميثوتريكسيت
+Leflunomide	ليفلونوميد	0		Arava,أرافا
+Adalimumab	أداليموماب	0		Humira,هيوميرا
+Etanercept	إيتانيرسبت	0		Enbrel,ايتانيرسبت
+Infliximab	إنفليكسيماب	0		Remicade,انفليكسيماب
+Tocilizumab	توسيليزوماب	0		Actemra
+Rituximab	ريتوكسيماب	0		MabThera
+Baricitinib	باريسيتينيب	0		باريسيتينيب
+Tofacitinib	توفاسيتينيب	0		Xeljanz
+Lidocaine	ليدوكائين	0		Lignocaine,Xylocaine,ليدوكين,زايلوكايين
+Lidocaine + Epinephrine	ليدوكائين + إبينفرين	1	Lidocaine|Epinephrine	Lidocaine with Adrenaline,ليدوكائين أدرينالين
+Lidocaine + Prilocaine	ليدوكائين + بريلوكائين	1	Lidocaine|Prilocaine	EMLA,إملا
+Bupivacaine	بوبيفاكائين	0		Marcaine,ماركاين
+Ropivacaine	روبيفاكائين	0		روبيفاكين
+Mepivacaine	ميبيفاكائين	0		ميبيفاكين
+Articaine	أرتيكائين	0		ارتيكائين
+Procaine	بروكاين	0		بروكائين
+Benzocaine	بنزوكائين	0		بنزوكين
+Propofol	بروبوفول	0		Diprivan,ديبريفان
+Ketamine	كيتامين	0		كيتامن
+Thiopental	ثيوبنتال	0		ثيوبينتال
+Etomidate	إيتوميدات	0		ايتوميدات
+Sevoflurane	سيفوفلوران	0		سيفوفلورين
+Isoflurane	أيزوفلوران	0		ايزوفلوران
+Desflurane	ديسفلوران	0		ديسفلورين
+Halothane	هالوثان	0		هالوثين
+Nitrous Oxide	أكسيد النيتروز	0		اكسيد النيتروز
+Dexmedetomidine	ديكسميديتوميدين	0		Precedex
+Atracurium	أتراكوريوم	0		اتراكوريوم
+Cisatracurium	سيس أتراكوريوم	0		سيساتراكوريوم
+Rocuronium	روكورونيوم	0		روكورونيوم
+Vecuronium	فيكورونيوم	0		فيكورونيوم
+Suxamethonium	سوكساميثونيوم	0		Succinylcholine,ساكسينيل كولين
+Sugammadex	سوجاماديكس	0		سوجامادكس
+Neostigmine	نيوستيجمين	0		نيوستجمين
+Pyridostigmine	بيريدوستيجمين	0		Mestinon,ميستينون
+Baclofen	باكلوفين	0		Lioresal,ليوريسال
+Tizanidine	تيزانيدين	0		Sirdalud,سيردالود
+Cyclobenzaprine	سيكلوبنزابرين	0		سيكلوبنزابرن
+Methocarbamol	ميثوكاربامول	0		Robaxin,روباكسين
+Orphenadrine	أورفينادرين	0		اورفينادرين
+Chlorzoxazone	كلورزوكسازون	0		كلورزوكسازون
+Thiocolchicoside	ثيوكولشيكوسيد	0		Muscoril,موسكوريل
+Eperisone	إيبيريسون	0		ايبيريسون
+Tolperisone	تولبيريسون	0		تولبيريسون
+Dantrolene	دانترولين	0		دانترولن
+Amlodipine	أملوديبين	0		Norvasc,املوديبين,نورفاسك
+Amlodipine + Valsartan	أملوديبين + فالسارتان	1	Amlodipine|Valsartan	Exforge,إكسفورج
+Amlodipine + Valsartan + Hydrochlorothiazide	أملوديبين + فالسارتان + هيدروكلوروثيازيد	1	Amlodipine|Valsartan|Hydrochlorothiazide	Exforge HCT
+Amlodipine + Telmisartan	أملوديبين + تلميسارتان	1	Amlodipine|Telmisartan	Twynsta
+Amlodipine + Olmesartan	أملوديبين + أولميسارتان	1	Amlodipine|Olmesartan	Sevikar
+Amlodipine + Perindopril	أملوديبين + بيريندوبريل	1	Amlodipine|Perindopril	Coveram,كوفيرام
+Amlodipine + Atorvastatin	أملوديبين + أتورفاستاتين	1	Amlodipine|Atorvastatin	Caduet
+Nifedipine	نيفيديبين	0		Adalat,أدالات
+Felodipine	فيلوديبين	0		Plendil
+Lercanidipine	ليركانيديبين	0		Zanidip
+Nicardipine	نيكارديبين	0		نيكارديبن
+Nimodipine	نيموديبين	0		نيموديبن
+Diltiazem	ديلتيازيم	0		ديلتياذيم
+Verapamil	فيراباميل	0		Isoptin,أيزوبتين
+Lisinopril	ليسينوبريل	0		Zestril,ليسنيوبريل,زستريل
+Lisinopril + Hydrochlorothiazide	ليسينوبريل + هيدروكلوروثيازيد	1	Lisinopril|Hydrochlorothiazide	Zestoretic
+Enalapril	إنالابريل	0		Renitec,انالابريل
+Enalapril + Hydrochlorothiazide	إنالابريل + هيدروكلوروثيازيد	1	Enalapril|Hydrochlorothiazide	Co-Renitec
+Captopril	كابتوبريل	0		Capoten,كابوتين
+Ramipril	راميبريل	0		Tritace,تريتاس
+Ramipril + Hydrochlorothiazide	راميبريل + هيدروكلوروثيازيد	1	Ramipril|Hydrochlorothiazide	Tritace Comp
+Perindopril	بيريندوبريل	0		Coversyl,كوفرسيل
+Perindopril + Indapamide	بيريندوبريل + إنداباميد	1	Perindopril|Indapamide	Noliprel
+Perindopril + Indapamide + Amlodipine	بيريندوبريل + إنداباميد + أملوديبين	1	Perindopril|Indapamide|Amlodipine	Triplixam
+Benazepril	بينازيبريل	0		بينازيبريل
+Fosinopril	فوسينوبريل	0		فوسينوبريل
+Quinapril	كوينابريل	0		كوينابريل
+Trandolapril	تراندولابريل	0		تراندولابريل
+Losartan	لوسارتان	0		Cozaar,كوزار,لوزارتان
+Losartan + Hydrochlorothiazide	لوسارتان + هيدروكلوروثيازيد	1	Losartan|Hydrochlorothiazide	Hyzaar,هايزر
+Valsartan	فالسارتان	0		Diovan,ديوفان
+Valsartan + Hydrochlorothiazide	فالسارتان + هيدروكلوروثيازيد	1	Valsartan|Hydrochlorothiazide	Co-Diovan,كوديوفان
+Sacubitril + Valsartan	ساكوبيتريل + فالسارتان	1	Sacubitril|Valsartan	Entresto,إنتريستو
+Telmisartan	تلميسارتان	0		Micardis,ميكارديس
+Telmisartan + Hydrochlorothiazide	تلميسارتان + هيدروكلوروثيازيد	1	Telmisartan|Hydrochlorothiazide	Micardis Plus
+Irbesartan	إيربيسارتان	0		Aprovel,ايربيسارتان,أبروفيل
+Irbesartan + Hydrochlorothiazide	إيربيسارتان + هيدروكلوروثيازيد	1	Irbesartan|Hydrochlorothiazide	CoAprovel
+Candesartan	كانديسارتان	0		Atacand,أتاكاند
+Candesartan + Hydrochlorothiazide	كانديسارتان + هيدروكلوروثيازيد	1	Candesartan|Hydrochlorothiazide	Atacand Plus
+Olmesartan	أولميسارتان	0		Olmetec,اولميسارتان
+Olmesartan + Hydrochlorothiazide	أولميسارتان + هيدروكلوروثيازيد	1	Olmesartan|Hydrochlorothiazide	Olmetec Plus
+Azilsartan	أزيلسارتان	0		Edarbi,ازيلسارتان
+Eprosartan	إيبروسارتان	0		ايبروسارتان
+Aliskiren	أليسكيرين	0		اليسكيرين
+Bisoprolol	بيسوبرولول	0		Concor,كونكور
+Bisoprolol + Hydrochlorothiazide	بيسوبرولول + هيدروكلوروثيازيد	1	Bisoprolol|Hydrochlorothiazide	Concor Plus,كونكور بلس
+Bisoprolol + Amlodipine	بيسوبرولول + أملوديبين	1	Bisoprolol|Amlodipine	Concor Amlo
+Metoprolol	ميتوبرولول	0		Betaloc,بيتا لوك
+Atenolol	أتينولول	0		Tenormin,تينورمين,اتينولول
+Carvedilol	كارفيديلول	0		Dilatrend,ديلاتيرند
+Nebivolol	نيبيفولول	0		Nebilet,نيبيلت
+Propranolol	بروبرانولول	0		Inderal,إندرال
+Labetalol	لابيتالول	0		Trandate
+Esmolol	إسمولول	0		اسمولول
+Sotalol	سوتالول	0		سوتالول
+Nadolol	نادولول	0		نادولول
+Timolol	تيمولول	0		تيمولول
+Celiprolol	سيليبرولول	0		سيليبرولول
+Methyldopa	ميثيل دوبا	0		Aldomet,ألدوميت
+Clonidine	كلونيدين	0		Catapres
+Moxonidine	موكسونيدين	0		Physiotens
+Hydralazine	هيدرالازين	0		Apresoline
+Minoxidil	مينوكسيديل	0		مينوكسيدل
+Doxazosin	دوكسازوسين	0		Cardura,كاردورا
+Terazosin	تيرازوسين	0		تيرازوسن
+Prazosin	برازوسين	0		برازوسن
+Sodium Nitroprusside	نيتروبروسيد الصوديوم	0		نيتروبروسيد
+Furosemide	فوروسيميد	0		Frusemide,Lasix,لازيكس,فيوروسيميد
+Torsemide	تورسيميد	0		Torasemide,تورسيمد
+Bumetanide	بوميتانيد	0		Burinex
+Hydrochlorothiazide	هيدروكلوروثيازيد	0		HCTZ,HCT,هيدروكلوروثيازايد
+Indapamide	إنداباميد	0		Natrilix,ناتريليكس,انداباميد
+Chlorthalidone	كلورثاليدون	0		كلورتاليدون
+Metolazone	ميتولازون	0		ميتولازون
+Spironolactone	سبيرونولاكتون	0		Aldactone,ألداكتون
+Eplerenone	إبليرينون	0		Inspra,ابليرينون
+Amiloride	أميلوريد	0		اميلوريد
+Triamterene	تريامتيرين	0		تريامترين
+Acetazolamide	أسيتازولاميد	0		Diamox,دياموكس
+Mannitol	مانيتول	0		مانيتول
+Digoxin	ديجوكسين	0		Lanoxin,لانوكسين
+Amiodarone	أميودارون	0		Cordarone,كوردارون
+Flecainide	فليكاينيد	0		فليكاينايد
+Propafenone	بروبافينون	0		بروبافينون
+Adenosine	أدينوزين	0		ادينوزين
+Dobutamine	دوبيوتامين	0		دوبيوتامن
+Dopamine	دوبامين	0		دوبامن
+Norepinephrine	نورإبينفرين	0		Noradrenaline,نورأدرينالين
+Epinephrine	إبينفرين	0		Adrenaline,أدرينالين,ادرينالين
+Phenylephrine	فينيليفرين	0		فينيل افرين
+Milrinone	ميلرينون	0		ميلرينون
+Ivabradine	إيفابرادين	0		Procoralan,ايفابرادين
+Ranolazine	رانولازين	0		Ranexa
+Trimetazidine	تريميتازيدين	0		Vastarel,فاستاريل
+Glyceryl Trinitrate	ثلاثي نترات الجليسيريل	0		Nitroglycerin,نيتروجليسرين
+Isosorbide Dinitrate	ثنائي نترات الأيزوسوربيد	0		Isordil,أيزورديل
+Isosorbide Mononitrate	أحادي نترات الأيزوسوربيد	0		أيزوسوربيد
+Nicorandil	نيكورانديل	0		نيكوراندل
+Warfarin	وارفارين	0		Coumadin,Marevan,ماريفان
+Heparin	هيبارين	0		UFH,هيبارن
+Enoxaparin	إينوكسابارين	0		Clexane,كليكسان,اينوكسابارين
+Tinzaparin	تينزابارين	0		Innohep
+Dalteparin	دالتيبارين	0		Fragmin
+Fondaparinux	فوندابارينوكس	0		Arixtra
+Rivaroxaban	ريفاروكسابان	0		Xarelto,زاريلتو
+Apixaban	أبيكسابان	0		Eliquis,إليكويس
+Dabigatran	دابيجاتران	0		Pradaxa,براداكسا
+Edoxaban	إيدوكسابان	0		Lixiana
+Clopidogrel	كلوبيدوجريل	0		Plavix,بلافيكس
+Clopidogrel + Aspirin	كلوبيدوجريل + أسبرين	1	Clopidogrel|Aspirin	CoPlavix
+Ticagrelor	تيكاجريلور	0		Brilinta,بريلينتا
+Prasugrel	براسوجريل	0		Effient
+Cilostazol	سيلوستازول	0		سيلوستازول
+Dipyridamole	ديبيريدامول	0		ديبيريدامول
+Pentoxifylline	بنتوكسيفيلين	0		Trental,ترنتال
+Streptokinase	ستربتوكيناز	0		ستربتوكاينيز
+Alteplase	ألتيبلاز	0		tPA,أكتيليز
+Tenecteplase	تينيكتيبلاز	0		ميتاليز
+Tranexamic Acid	حمض الترانيكساميك	0		Cyklokapron,كابرون
+Etamsylate	إيتامسيلات	0		Dicynone,ديسينون
+Phytomenadione	فيتوميناديون (فيتامين ك1)	0		Vitamin K1,فيتامين ك
+Protamine Sulfate	كبريتات البروتامين	0		بروتامين
+Atorvastatin	أتورفاستاتين	0		Lipitor,ليبيتور,اتورفاستاتين
+Rosuvastatin	روسوفاستاتين	0		Crestor,كريستور
+Simvastatin	سيمفاستاتين	0		Zocor,زوكور
+Pravastatin	برافاستاتين	0		برافاستاتن
+Fluvastatin	فلوفاستاتين	0		فلوفاستاتن
+Pitavastatin	بيتافاستاتين	0		بيتافاستاتن
+Lovastatin	لوفاستاتين	0		لوفاستاتن
+Ezetimibe	إيزيتيميب	0		Ezetrol,ايزيتيميب
+Ezetimibe + Atorvastatin	إيزيتيميب + أتورفاستاتين	1	Ezetimibe|Atorvastatin	Atozet
+Ezetimibe + Rosuvastatin	إيزيتيميب + روسوفاستاتين	1	Ezetimibe|Rosuvastatin	Rosuzet
+Ezetimibe + Simvastatin	إيزيتيميب + سيمفاستاتين	1	Ezetimibe|Simvastatin	Inegy
+Fenofibrate	فينوفيبرات	0		Lipanthyl,ليبانثيل
+Gemfibrozil	جيمفيبروزيل	0		Lopid
+Bezafibrate	بيزافيبرات	0		بيزافيبرات
+Evolocumab	إيفولوكوماب	0		Repatha
+Alirocumab	ألييروكوماب	0		Praluent
+Inclisiran	إنكليسيران	0		Leqvio
+Cholestyramine	كوليستيرامين	0		كوليسترامين
+Omega-3 Acid Ethyl Esters	أحماض أوميغا 3	0		Omacor,أوماكور
+Diosmin + Hesperidin	ديوسمين + هيسبيريدين	1	Diosmin|Hesperidin	Daflon,دافلون
+Calcium Dobesilate	دوبسيلات الكالسيوم	0		Doxium,دوكسيوم
+Omeprazole	أوميبرازول	0		Losec,اوميبرازول,لوسيك
+Esomeprazole	إيزوميبرازول	0		Nexium,ايزوميبرازول,نيكسيوم
+Pantoprazole	بانتوبرازول	0		Controloc,كونترولوك,بانتولوك
+Lansoprazole	لانسوبرازول	0		Lanzor,لانزور
+Rabeprazole	رابيبرازول	0		Pariet,باريت
+Dexlansoprazole	ديكسلانسوبرازول	0		Dexilant,ديكسيلانت
+Famotidine	فاموتيدين	0		Pepcid,بيبسيد,فاموتيدن
+Ranitidine	رانيتيدين	0		Zantac,زانتاك
+Cimetidine	سيميتيدين	0		Tagamet
+Nizatidine	نيزاتيدين	0		نيزاتيدن
+Aluminium Hydroxide + Magnesium Hydroxide	هيدروكسيد الألمنيوم + هيدروكسيد المغنيسيوم	1	Aluminium Hydroxide|Magnesium Hydroxide	Maalox,مالوكس
+Aluminium Hydroxide + Magnesium Hydroxide + Simethicone	هيدروكسيد الألمنيوم + هيدروكسيد المغنيسيوم + سيميثيكون	1	Aluminium Hydroxide|Magnesium Hydroxide|Simethicone	Mylanta,Maalox Plus
+Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate	ألجينات الصوديوم + بيكربونات الصوديوم + كربونات الكالسيوم	1	Sodium Alginate|Sodium Bicarbonate|Calcium Carbonate	Gaviscon,جافيسكون
+Sucralfate	سوكرالفات	0		سوكرالفيت
+Bismuth Subsalicylate	تحت ساليسيلات البزموت	0		بزموت
+Misoprostol	ميزوبروستول	0		Cytotec,سايتوتيك
+Vonoprazan	فونوبرازان	0		Takecab,فونوبرازان
+Metoclopramide	ميتوكلوبراميد	0		Plasil,Primperan,بلازيل,بريمبيران
+Domperidone	دومبيريدون	0		Motilium,موتيليوم
+Ondansetron	أوندانسيترون	0		Zofran,زوفران,اوندانسيترون
+Granisetron	جرانيسيترون	0		Kytril,كيترل
+Palonosetron	بالونوسيترون	0		بالونوسيترون
+Itopride	إيتوبريد	0		Ganaton,جاناتون,ايتوبريد
+Cinitapride	سينيتابريد	0		سينيتابريد
+Mosapride	موسابريد	0		موسابريد
+Meclizine + Pyridoxine	ميكليزين + بيريدوكسين	1	Meclizine|Pyridoxine	Navidoxine,نافيدوكسين
+Doxylamine + Pyridoxine	دوكسيلامين + بيريدوكسين	1	Doxylamine|Pyridoxine	Diclectin
+Betahistine	بيتاهستين	0		Betaserc,بيتاسيرك
+Dimenhydrinate	دايمينهيدرينات	0		Dramamine,درامامين
+Aprepitant	أبريبيتانت	0		أبريبيتانت
+Hyoscine Butylbromide	هيوسين بيوتيل بروميد	0		Buscopan,بوسكوبان
+Mebeverine	ميبيفيرين	0		Duspatalin,دوسباتالين
+Trimebutine	تريميبوتين	0		Debridat,ديبريدات
+Otilonium Bromide	بروميد الأوتيلونيوم	0		Spasmomen,سبازمومين
+Pinaverium Bromide	بروميد البينافيريوم	0		Dicetel
+Alverine + Simethicone	ألفيرين + سيميثيكون	1	Alverine|Simethicone	Meteospasmyl
+Dicycloverine	ديسيكلوفيرين	0		Dicyclomine,ديسيكلومين
+Pipenzolate + Simethicone	بيبينزولات + سيميثيكون	1	Pipenzolate|Simethicone	بيبينزولات
+Simethicone	سيميثيكون	0		Deflat,ديفلات,اسبيكول
+Loperamide	لوبيراميد	0		Imodium,إيموديوم
+Racecadotril	راسيكادوتريل	0		Hidrasec,هيدراسيك
+Diosmectite	ديوسمكتيت	0		Smecta,سميكتا
+Oral Rehydration Salts	أملاح الإماهة الفموية	0		ORS,محلول معالجة الجفاف
+Lactulose	لاكتولوز	0		Duphalac,دوفالاك
+Macrogol	ماكروجول	0		Polyethylene Glycol,PEG 3350,Movicol,موفيكول
+Bisacodyl	بيساكوديل	0		Dulcolax,دولكولاكس
+Sodium Picosulfate	بيكوسلفات الصوديوم	0		بيكوسلفات
+Senna	سنا	0		سنامكي
+Glycerol	جليسرول	0		Glycerin,جليسرين
+Prucalopride	بروكالوبريد	0		Resolor
+Psyllium Husk	قشور السيليوم	0		أسبغول
+Ursodeoxycholic Acid	حمض أورسوديوكسي كوليك	0		Ursofalk,أورسوفالك
+Silymarin	سيليمارين	0		Legalon,ليجالون
+Mesalazine	ميسالازين	0		Mesalamine,Asacol,Pentasa,بنتاسا
+Olsalazine	أولسالازين	0		اولسالازين
+Budesonide	بوديسونيد	0		Entocort,Pulmicort,بالميكورت
+Pancreatin	بنكرياتين	0		Creon,كريون
+Alpha-Amylase	ألفا أميليز	0		Maxilase,ماكسيلاز
+Serratiopeptidase	سيراتيوبيبتيداز	0		سيراتيوبيبتيداز
+Chymotrypsin + Trypsin	كيموتربسين + تربسين	1	Chymotrypsin|Trypsin	Alphintern,ألفنترن
+Salbutamol	سالبوتامول	0		Albuterol,Ventolin,فنتولين
+Levosalbutamol	ليفوسالبوتامول	0		Xopenex
+Terbutaline	تيربوتالين	0		Bricanyl
+Salmeterol	سالميتيرول	0		Serevent
+Formoterol	فورموتيرول	0		فورموتيرول
+Ipratropium Bromide	بروميد الإبراتروبيوم	0		Atrovent,أتروفنت
+Ipratropium + Salbutamol	إبراتروبيوم + سالبوتامول	1	Ipratropium|Salbutamol	Combivent,Duolin,كومبيفنت
+Tiotropium Bromide	بروميد التيوتروبيوم	0		Spiriva,سبيريفا
+Glycopyrronium	جليكوبيرونيوم	0		جليكوبيرونيوم
+Umeclidinium	أوميكليدينيوم	0		اوميكليدينيوم
+Fluticasone Propionate	فلوتيكازون بروبيونات	0		Flixotide,فليكسوتيد
+Fluticasone Furoate	فلوتيكازون فيوروات	0		Avamys,أفاميس
+Fluticasone + Salmeterol	فلوتيكازون + سالميتيرول	1	Fluticasone|Salmeterol	Seretide,سيريتايد
+Budesonide + Formoterol	بوديسونيد + فورموتيرول	1	Budesonide|Formoterol	Symbicort,سيمبيكورت
+Beclometasone	بيكلوميثازون	0		Clenil,بيكلوميتازون
+Beclometasone + Formoterol	بيكلوميثازون + فورموتيرول	1	Beclometasone|Formoterol	Foster,فوستر
+Mometasone Furoate	موميتازون فيوروات	0		Nasonex,Elocon,نازونيكس,إليكون
+Ciclesonide	سيكليسونيد	0		Alvesco
+Triamcinolone Acetonide	تريامسينولون أسيتونيد	0		Nasacort,Kenacort,كينالوج
+Montelukast	مونتيلوكاست	0		Singulair,سينجولير
+Zafirlukast	زافيرلوكاست	0		زافيرلوكاست
+Theophylline	ثيوفيلين	0		ثيوفيلن
+Aminophylline	أمينوفيلين	0		امينوفيلين
+Doxofylline	دوكسوفيلين	0		دوكسوفيلين
+Roflumilast	روفلوميلاست	0		روفلوميلاست
+Acetylcysteine	أسيتيل سيستئين	0		N-Acetylcysteine,NAC,Fluimucil,فلويموسيل
+Carbocisteine	كاربوسيستئين	0		كاربوسستين
+Bromhexine	برومهيكسين	0		Bisolvon,بيسولفون
+Ambroxol	أمبروكسول	0		Mucosolvan,ميوكوسولفان
+Guaifenesin	غوايفينيسين	0		جوايفينيسين
+Erdosteine	إردوستئين	0		اردوستين
+Dextromethorphan	ديكستروميثورفان	0		ديكستروميثورفان
+Butamirate Citrate	سترات البيوتاميرات	0		Sinecod,سينيكود
+Levodropropizine	ليفودروبروبيزين	0		ليفودروبروبيزين
+Cloperastine	كلوبيراستين	0		كلوبيراستين
+Oxomemazine	أوكسوميمازين	0		Toplexil,توبلكسيل
+Ivy Leaf Extract	خلاصة ورق اللبلاب	0		Prospan,بروسبان
+Pseudoephedrine	سودوإيفيدرين	0		سودوافيدرين
+Xylometazoline	زيلوميتازولين	0		Otrivin,أوتريفين
+Oxymetazoline	أوكسيميتازولين	0		أوكسي ميتازولين
+Cetirizine	سيتيريزين	0		Zyrtec,زيرتيك,ستريزين
+Levocetirizine	ليفوسيتيريزين	0		Xyzal,زايزال
+Loratadine	لوراتادين	0		Claritin,كلاريتين
+Desloratadine	ديسلوراتادين	0		Aerius,إيريوس
+Fexofenadine	فيكسوفينادين	0		Telfast,تلفاست,الليجرا
+Bilastine	بيلاستين	0		بيلاستين
+Rupatadine	روباتادين	0		Rupafin,روبافين
+Ebastine	إيباستين	0		Kestine,كستين
+Chlorpheniramine	كلورفينيرامين	0		Piriton,كلورفنيرامين
+Dexchlorpheniramine	ديكسكلورفينيرامين	0		Polaramine
+Diphenhydramine	ديفينهيدرامين	0		Benadryl,بينادريل
+Hydroxyzine	هيدروكسيزين	0		Atarax,أتاراكس
+Promethazine	بروميثازين	0		Phenergan,فينيرجان
+Cyproheptadine	سيبروهيبتادين	0		Periactin,تريزوريكس
+Ketotifen	كيتوتيفين	0		Zaditen,زاديتن
+Azelastine	أزيلاستين	0		أزيلاستين
+Olopatadine	أولوباتادين	0		Patanol,باتانول
+Sodium Cromoglicate	كروموجليكات الصوديوم	0		Cromolyn
+Omalizumab	أوماليزوماب	0		Xolair
+Metformin	ميتفورمين	0		Glucophage,جلوكوفاج
+Glimepiride	جليميبرايد	0		Amaryl,أماريل
+Gliclazide	جليكلازيد	0		Diamicron,دياميكرون
+Glibenclamide	جليبنكلاميد	0		Glyburide,Daonil,داونيل
+Glipizide	جليبيزيد	0		جليبيزايد
+Pioglitazone	بيوجليتازون	0		Actos,أكتوس
+Sitagliptin	سيتاجليبتين	0		Januvia,جانوفيا
+Sitagliptin + Metformin	سيتاجليبتين + ميتفورمين	1	Sitagliptin|Metformin	Janumet,جانوميت
+Vildagliptin	فيلداجليبتين	0		Galvus,جالفوس
+Vildagliptin + Metformin	فيلداجليبتين + ميتفورمين	1	Vildagliptin|Metformin	Galvus Met
+Linagliptin	ليناجليبتين	0		Trajenta,تراجينتا
+Linagliptin + Metformin	ليناجليبتين + ميتفورمين	1	Linagliptin|Metformin	Jentadueto
+Saxagliptin	ساكساجليبتين	0		Onglyza
+Alogliptin	ألوجليبتين	0		ألوجليبتين
+Empagliflozin	إمباجليفلوزين	0		Jardiance,جارديانس
+Empagliflozin + Metformin	إمباجليفلوزين + ميتفورمين	1	Empagliflozin|Metformin	Synjardy
+Dapagliflozin	داباجليفلوزين	0		Forxiga,فورسيجا
+Dapagliflozin + Metformin	داباجليفلوزين + ميتفورمين	1	Dapagliflozin|Metformin	Xigduo
+Canagliflozin	كاناجليفلوزين	0		Invokana
+Ertugliflozin	إرتوجليفلوزين	0		Steglatro
+Liraglutide	ليراجلوتيد	0		Victoza,Saxenda,فيكتوزا,ساكسيندا
+Semaglutide	سيماجلوتيد	0		Ozempic,Wegovy,أوزمبك
+Dulaglutide	دولاجلوتيد	0		Trulicity
+Exenatide	إكسيناتيد	0		اكسيناتيد
+Tirzepatide	تيرزيباتيد	0		Mounjaro,مونجارو
+Acarbose	أكاربوز	0		Glucobay
+Repaglinide	ريباجلينيد	0		Novonorm,نوفونورم
+Nateglinide	ناتيغلينيد	0		Starlix
+Insulin Regular	إنسولين نظامي (منتظم)	0		Actrapid,Humulin R,أكترابيد
+Insulin NPH	إنسولين NPH متوسط المفعول	0		Insulatard,Humulin N
+Insulin Mixtard 30/70	إنسولين مخلوط 30/70	1	Insulin Regular|Insulin NPH	Mixtard 30,ميكستارد
+Insulin Glargine	إنسولين جلارجين	0		Lantus,Toujeo,لانتوس
+Insulin Detemir	إنسولين ديتيمير	0		Levemir,ليفيمير
+Insulin Degludec	إنسولين ديجلوديك	0		Tresiba,تريسيبا
+Insulin Aspart	إنسولين أسبارت	0		NovoRapid,نوفورابيد
+Insulin Lispro	إنسولين ليسبرو	0		Humalog,هيومالوج
+Insulin Glulisine	إنسولين جلوليسين	0		Apidra,أبيدرا
+Glucagon	جلوكاجون	0		جلوكاجون
+Levothyroxine	ليفوثيروكسين	0		Euthyrox,Eltroxin,التروكسين,يوثيروكس
+Liothyronine	ليوثيرونين	0		ليوثيرونين
+Carbimazole	كاربيمازول	0		Neomercazole,نيوميركازول
+Methimazole	ميثيمازول	0		Tapazole
+Propylthiouracil	بروبيل ثيوراسيل	0		PTU
+Prednisolone	بريدنيزولون	0		بريدنيزولون
+Prednisone	بريدنيزون	0		بريدنيزون
+Dexamethasone	ديكساميثازون	0		Decadron,ديكادرون
+Methylprednisolone	ميثيل بريدنيزولون	0		Solu-Medrol,Medrol,سولو ميدرول
+Hydrocortisone	هيدروكورتيزون	0		Solu-Cortef,سولوكورتيف
+Betamethasone	بيتاميثازون	0		Diprofos,Celestone,ديبروفوس
+Deflazacort	ديفلازاكورت	0		Calcort
+Fludrocortisone	فلودروكورتيزون	0		Florinef
+Estradiol	إستراديول	0		استراديول
+Progesterone	بروجستيرون	0		Utrogestan,يوتروجيستان
+Dydrogesterone	ديدروجيستيرون	0		Duphaston,دوفاستون
+Medroxyprogesterone	ميدروكسي بروجستيرون	0		Provera,Depo-Provera
+Norethisterone	نوريثيستيرون	0		Primolut N,بريمولوت
+Levonorgestrel	ليفونورجيستريل	0		ليفونورجيستريل
+Ethinylestradiol + Levonorgestrel	إيثينيل إستراديول + ليفونورجيستريل	1	Ethinylestradiol|Levonorgestrel	Microgynon
+Ethinylestradiol + Drospirenone	إيثينيل إستراديول + دروسبيرينون	1	Ethinylestradiol|Drospirenone	Yasmin,ياسمين
+Ethinylestradiol + Cyproterone	إيثينيل إستراديول + سيبروتيرون	1	Ethinylestradiol|Cyproterone	Diane 35
+Desogestrel	ديسوجيستريل	0		Cerazette
+Etonogestrel	إيتونوجيستريل	0		Implanon
+Oxytocin	أوكسيتوسين	0		Syntocinon,أوكسيتوسين
+Methylergometrine	ميثيل إرجومترين	0		Methergine,ميثيرجين
+Carboprost	كاربوبروست	0		كاربوبروست
+Clomifene Citrate	كلوميفين سترات	0		Clomid,كلوميد
+Letrozole	ليتروزول	0		Femara,فيمارا
+Cabergoline	كابيرجولين	0		Dostinex,دوستينكس
+Bromocriptine	بروموكريبتين	0		Parlodel
+Testosterone	تيستوستيرون	0		Nebido,Sustanon,سوستانون
+Human Chorionic Gonadotropin	هرمون الحمل البشري (HCG)	0		HCG,Pregnyl,Choriomon
+Somatropin	سوماتروبين (هرمون النمو)	0		Growth Hormone
+Desmopressin	ديسموبريسين	0		Minirin,مينيرين
+Octreotide	أوكتريوتيد	0		Sandostatin
+Alendronate	أليندرونات	0		Fosamax,فوساماكس
+Risedronate	ريزيدرونات	0		Actonel
+Ibandronate	إيباندرونات	0		Bonviva
+Zoledronic Acid	حمض الزوليدرونيك	0		Aclasta
+Denosumab	دينوسوماب	0		Prolia
+Calcitonin	كالسيتونين	0		Miacalcic
+Cinacalcet	سيناكالسيت	0		سيناكالسيت
+Diazepam	ديازيبام	0		Valium,فاليوم
+Lorazepam	لورازيبام	0		Ativan,أتيفان
+Midazolam	ميدازولام	0		Dormicum,دورميكوم
+Clonazepam	كلونازيبام	0		Rivotril,ريفوتريل
+Alprazolam	ألبرازولام	0		Xanax,زاناكس
+Bromazepam	برومازيبام	0		Lexotanil,ليكسوتانيل
+Chlordiazepoxide	كلورديازيبوكسيد	0		Librax
+Clobazam	كلوبازام	0		كلوبازام
+Flumazenil	فلومازينيل	0		فلومازينيل
+Zolpidem	زولبيديم	0		Stilnox,ستيلنوكس
+Zopiclone	زوبيكلون	0		زوبيكلون
+Eszopiclone	إسزوبيكلون	0		إسزوبيكلون
+Melatonin	ميلاتونين	0		ميلاتونين
+Buspirone	بوسبيرون	0		بوسبيرون
+Sodium Valproate	فالبروات الصوديوم	0		Depakine,ديباكين,حمض الفالبرويك
+Carbamazepine	كاربامازيبين	0		Tegretol,تيجريتول
+Oxcarbazepine	أوكسكاربازيبين	0		Trileptal,تريليبتال
+Lamotrigine	لاموتريجين	0		Lamictal,لاميكتال
+Levetiracetam	ليفيتيراسيتام	0		Keppra,كيبرا
+Topiramate	توبيرامات	0		Topamax,توباماكس
+Phenytoin	فينيتوين	0		Epanutin,إيبانوتين
+Phenobarbital	فينوباربيتال	0		Phenobarbitone,لومينال
+Pregabalin	بريجابالين	0		Lyrica,ليريكا
+Gabapentin	جابابنتين	0		Neurontin,نيورونتين
+Lacosamide	لاكوساميد	0		Vimpat,فيمبات
+Brivaracetam	بريفاراسيتام	0		Briviact
+Ethosuximide	إيثوسوكسيميد	0		إيثوسوكسيميد
+Zonisamide	زونيساميد	0		زونيساميد
+Vigabatrin	فيجاباترين	0		فيجاباترين
+Clorazepate	كلورازيبات	0		كلورازيبات
+Levodopa + Carbidopa	ليفودوبا + كاربيدوبا	1	Levodopa|Carbidopa	Sinemet,سينيميت
+Levodopa + Benserazide	ليفودوبا + بنسيرازيد	1	Levodopa|Benserazide	Madopar
+Pramipexole	براميبكسول	0		Sifrol
+Ropinirole	روبينيرول	0		روبينيرول
+Rasagiline	راساجيلين	0		Azilect
+Selegiline	سيليجيلين	0		سيليجيلين
+Entacapone	إنتاكابون	0		إنتاكابون
+Amantadine	أمانتادين	0		أمانتادين
+Trihexyphenidyl	تريهيكسيفينيديل	0		Artane,أرتين
+Procyclidine	بروسيكليدين	0		Kemadrin
+Biperiden	بيبيريدين	0		Akineton
+Donepezil	دونيبيزيل	0		Aricept,أريسيبت
+Rivastigmine	ريفاستيجمين	0		Exelon
+Galantamine	جالانتامين	0		جالانتامين
+Memantine	ميمانتين	0		Ebixa
+Sumatriptan	سوماتريبتان	0		Imigran,إيميجران
+Zolmitriptan	زولميتريبتان	0		Zomig,زوميج
+Rizatriptan	ريزاتريبتان	0		ريزاتريبتان
+Eletriptan	إليتريبتان	0		Relpax
+Flunarizine	فلوناريزين	0		Sibelium,سيبيليوم
+Cinnarizine	سيناريزين	0		Stugeron,ستوجيرون
+Piracetam	بيراسيتام	0		Nootropil,نوتروبيل
+Citicoline	سيتيكولين	0		Somazina,سومازينا
+Escitalopram	إسيتالوبرام	0		Cipralex,سيبرالكس
+Citalopram	سيتالوبرام	0		Cipramil,سيبراميل
+Sertraline	سيرترالين	0		Lustral,Zoloft,لوسترال,زولوفت
+Fluoxetine	فلوكسيتين	0		Prozac,بروزاك
+Paroxetine	باروكستين	0		Seroxat,سيروكسات
+Fluvoxamine	فلوفوكسامين	0		Faverin
+Venlafaxine	فينلافاكسين	0		Efexor,إيفكسور
+Desvenlafaxine	ديسفينلافاكسين	0		Pristiq
+Duloxetine	دولوكستين	0		Cymbalta,سيمبالتا
+Mirtazapine	ميرتازابين	0		Remeron,ريميرون
+Bupropion	بوبروبيون	0		Wellbutrin
+Trazodone	ترازودون	0		ترازودون
+Agomelatine	أجوميلاتين	0		Valdoxan
+Vortioxetine	فورتيوكسيتين	0		Brintellix
+Amitriptyline	أميتريبتيلين	0		Tryptizol,تريبتيزول
+Imipramine	إيميبرامين	0		Tofranil
+Clomipramine	كلوميبرامين	0		Anafranil,أنافرانيل
+Nortriptyline	نورتريبتيلين	0		نورتريبتيلين
+Haloperidol	هالوبيريدول	0		Haldol,هالدول
+Chlorpromazine	كلوربرومازين	0		Largactil
+Fluphenazine	فلوفينازين	0		فلوفينازين
+Sulpiride	سولبيريد	0		Dogmatil,دوجماتيل
+Amisulpride	أميسولبريد	0		Solian
+Risperidone	ريسبيريدون	0		Risperdal,ريسبردال
+Olanzapine	أولانزابين	0		Zyprexa,زيبريكسا
+Quetiapine	كيتيابين	0		Seroquel,سيروكويل
+Aripiprazole	أريبيبرازول	0		Abilify,أبيليفاي
+Clozapine	كلوزابين	0		Leponex
+Paliperidone	باليبيريدون	0		Invega
+Ziprasidone	زيبراسيدون	0		زيبراسيدون
+Lithium Carbonate	كربونات الليثيوم	0		ليثيوم
+Methylphenidate	ميثيل فينيدات	0		Ritalin,Concerta,ريتالين
+Atomoxetine	أتوموكستين	0		Strattera
+Modafinil	مودافينيل	0		مودافينيل
+Tamsulosin	تامسولوسين	0		Omnic,أومنيك
+Alfuzosin	ألفوزوسين	0		Xatral
+Silodosin	سيلودوسين	0		سيلودوسين
+Finasteride	فيناستيرايد	0		Proscar,Propecia,بروسكار
+Dutasteride	دوتاستيرايد	0		Avodart,أفودارت
+Tamsulosin + Dutasteride	تامسولوسين + دوتاستيرايد	1	Tamsulosin|Dutasteride	Duodart
+Solifenacin	سوليفيناسين	0		Vesicare,فيزيكير
+Oxybutynin	أوكسيبوتينين	0		Ditropan
+Tolterodine	تولتيرودين	0		Detrusitol
+Mirabegron	ميرابيجرون	0		Betmiga
+Trospium Chloride	كلوريد التروسبيوم	0		تروسبيوم
+Sildenafil	سيلدينافيل	0		Viagra,فياجرا
+Tadalafil	تادالافيل	0		Cialis,سياليس
+Vardenafil	فاردينافيل	0		Levitra
+Avanafil	أفانافيل	0		أفانافيل
+Dapoxetine	دابوكستين	0		Priligy
+Potassium Citrate	سترات البوتاسيوم	0		يوروسيترا
+Phenazopyridine	فينازوبيريدين	0		يوريكول
+Bethanechol	بيثانيكول	0		بيثانيكول
+Latanoprost	لاتانوبروست	0		Xalatan,زالابروست
+Travoprost	ترافوبروست	0		Travatan
+Bimatoprost	بيماتوبروست	0		Lumigan
+Dorzolamide	دورزولاميد	0		Trusopt
+Dorzolamide + Timolol	دورزولاميد + تيمولول	1	Dorzolamide|Timolol	Cosopt,كوسوبت
+Brimonidine	بريمونيدين	0		Alphagan
+Brinzolamide	برينزولاميد	0		Azopt
+Pilocarpine	بيلوكاربين	0		بيلوكاربين
+Atropine	أتروبين	0		اتروبين
+Tropicamide	تروبيكاميد	0		Mydriacyl
+Cyclopentolate	سيكلوبنتولات	0		سيكلوبنتولات
+Nepafenac	نيبافيناك	0		Nevanac
+Ketorolac Ophthalmic	كيتورولاك عيني	0		Acular
+Dexamethasone + Tobramycin	ديكساميثازون + توبراميسين	1	Dexamethasone|Tobramycin	Tobradex,توبرادكس
+Dexamethasone + Neomycin + Polymyxin B	ديكساميثازون + نيوميسين + بوليميكسين ب	1	Dexamethasone|Neomycin|Polymyxin B	Maxitrol
+Fluorometholone	فلوروميثولون	0		FML
+Loteprednol	لوتيبريدنول	0		Lotemax
+Sodium Hyaluronate	هيالورونات الصوديوم	0		Hyfresh,هاي فريش
+Carboxymethylcellulose	كربوكسي ميثيل سيليلوز	0		Refresh Tears,ريفريش تيرز
+Hypromellose	هيبروميلوز	0		Artelac
+Tetrahydrozoline	تيتراهيدروزولين	0		Visine
+Naphazoline	نافازولين	0		نافازولين
+Ranibizumab	رانيبيزوماب	0		Lucentis
+Aflibercept	أفليبرسبت	0		Eylea
+Bevacizumab	بيفاسيزوماب	0		Avastin
+Hydroquinone	هيدروكينون	0		هيدروكينون
+Tretinoin	تريتينوين	0		Retin-A,أكريتين
+Adapalene	أدابالين	0		Differin,ديفرين
+Adapalene + Benzoyl Peroxide	أدابالين + بنزويل بيروكسيد	1	Adapalene|Benzoyl Peroxide	Epiduo
+Benzoyl Peroxide	بنزويل بيروكسيد	0		Benzac
+Isotretinoin	أيزوتريتينوين	0		Roaccutane,رواكيوتان
+Azelaic Acid	حمض الأزيليك	0		Skinoren,سكينورين
+Salicylic Acid	حمض الساليسيليك	0		ساليسيليك اسيد
+Calcipotriol	كالسيبوتريول	0		Daivonex
+Calcipotriol + Betamethasone	كالسيبوتريول + بيتاميثازون	1	Calcipotriol|Betamethasone	Daivobet
+Tacrolimus	تاكروليموس	0		Protopic
+Pimecrolimus	بيميكروليموس	0		Elidel
+Clobetasol Propionate	كلوبيتازول بروبيونات	0		Dermovate,ديرموفيت
+Mometasone	موميتازون	0		Elocom,إليكون
+Betamethasone Valerate	بيتاميثازون فاليرات	0		Betnovate,بيتنوفيت
+Betamethasone + Fusidic Acid	بيتاميثازون + حمض الفيوسيديك	1	Betamethasone|Fusidic Acid	Fucicort,فيوسيكورت
+Hydrocortisone + Fusidic Acid	هيدروكورتيزون + حمض الفيوسيديك	1	Hydrocortisone|Fusidic Acid	Fucidin H
+Betamethasone + Clotrimazole + Gentamicin	بيتاميثازون + كلوتريمازول + جنتاميسين	1	Betamethasone|Clotrimazole|Gentamicin	Quadriderm,كوادريديرم
+Hydrocortisone + Miconazole	هيدروكورتيزون + ميكونازول	1	Hydrocortisone|Miconazole	Daktacort,داكتاكورت
+Triamcinolone + Nystatin + Neomycin + Gramicidin	تريامسينولون + نيستاتين + نيوميسين + جراميسيدين	1	Triamcinolone|Nystatin|Neomycin|Gramicidin	Kenacomb,كيناكومب
+Dexpanthenol	ديكسبانثينول	0		Bepanthen,بيبانثين
+Zinc Oxide	أكسيد الزنك	0		زنك اوكسيد
+Calamine	كالامين	0		كالامين
+Povidone-Iodine	بوفيدون أيودين	0		Betadine,بيتادين
+Chlorhexidine	كلورهيكسيدين	0		Hibiclens
+Hydrogen Peroxide	بيروكسيد الهيدروجين	0		ماء الأكسجين
+Ethanol	إيثانول	0		كحول طبي
+Urea	يوريا	0		يوريا
+Panthenol	بانثينول	0		بانثينول
+Finasteride Topical	فيناستيرايد موضعي	0		فيناستيرايد
+Minoxidil Topical	مينوكسيديل موضعي	0		Regaine,ريجين
+Selenium Sulfide	كبريتيد السيلينيوم	0		Selsun
+Coal Tar	قطران الفحم	0		قطران الفحم
+Ascorbic Acid	حمض الأسكوربيك (فيتامين ج)	0		Vitamin C,فيتامين سي
+Cholecalciferol	كوليكالسيفيرول (فيتامين د3)	0		Vitamin D3,فيتامين د
+Alfacalcidol	ألفاكالسيدول	0		One-Alpha,ون ألفا
+Calcitriol	كالسيتريول	0		Rocaltrol
+Cyanocobalamin	سيانوكوبالامين (فيتامين ب12)	0		Vitamin B12,فيتامين ب12
+Methylcobalamin	ميثيل كوبالامين	0		ميثيل كوبالامين
+Thiamine	ثيامين (فيتامين ب1)	0		Vitamin B1,فيتامين ب1
+Riboflavin	ريبوفلافين (فيتامين ب2)	0		Vitamin B2,فيتامين ب2
+Niacinamide	نياسيناميد (فيتامين ب3)	0		Nicotinamide,Vitamin B3
+Pyridoxine	بيريدوكسين (فيتامين ب6)	0		Vitamin B6,فيتامين ب6
+Biotin	بيوتين (فيتامين ب7)	0		Vitamin B7
+Folic Acid	حمض الفوليك (فيتامين ب9)	0		Folate,فوليك اسيد
+Calcium + Vitamin D3	كالسيوم + فيتامين د3	1	Calcium|Cholecalciferol	Caltrate,كالتريت
+Vitamin B1 + B6 + B12	فيتامين ب1 + ب6 + ب12	1	Thiamine|Pyridoxine|Cyanocobalamin	Neurobion,نيوروبيون
+Retinol	ريتينول (فيتامين أ)	0		Vitamin A,فيتامين أ
+Tocopherol	توكوفيرول (فيتامين هـ)	0		Vitamin E,فيتامين هـ
+Ferrous Sulfate	كبريتات الحديدوز	0		حديد
+Ferrous Fumarate	فيومارات الحديدوز	0		حديد فيومارات
+Ferrous Gluconate	جلوكونات الحديدوز	0		حديد جلوكونات
+Iron Sucrose	حديد سكروز	0		Venofer,فينوفير
+Ferric Carboxymaltose	كاربوكسي مالتوز الحديديك	0		Ferinject,فيرينجكت
+Iron Polymaltose Complex	حديد بولي مالتوز	0		Maltofer,مالتوفير
+Iron + Folic Acid	حديد + حمض الفوليك	1	Iron|Folic Acid	Feroglobin,فيفول
+Calcium Carbonate	كربونات الكالسيوم	0		كالسيوم
+Calcium Gluconate	جلوكونات الكالسيوم	0		جلوكونات الكالسيوم
+Calcium Citrate	سترات الكالسيوم	0		سترات الكالسيوم
+Magnesium Sulfate	كبريتات المغنيسيوم	0		مغنيسيوم
+Magnesium Oxide	أكسيد المغنيسيوم	0		أكسيد المغنيسيوم
+Zinc Sulfate	كبريتات الزنك	0		زنك
+Potassium Chloride	كلوريد البوتاسيوم	0		بوتاسيوم
+Sodium Bicarbonate	بيكربونات الصوديوم	0		بيكربونات الصوديوم
+Sodium Chloride	كلوريد الصوديوم (محلول ملحي)	0		Normal Saline,NS 0.9%
+Dextrose	دكستروز (جلوكوز)	0		Glucose,D5W,D10W
+Ringer Lactate	محلول رينجر لاكتات	0		Lactated Ringer's
+Albumin Human	ألبومين بشري	0		ألبومين
+Multivitamins	فيتامينات متعددة	0		ملتي فيتامين
+L-Carnitine	إل-كارنيتين	0		كارنيتين
+Coenzyme Q10	كوإنزيم Q10	0		CoQ10
+Glucosamine + Chondroitin	جلوكوزامين + كوندرويتين	1	Glucosamine|Chondroitin	جلوكوزامين
+Cisplatin	سيسبلاتين	0		سيسبلاتين
+Carboplatin	كاربوبلاتين	0		كاربوبلاتين
+Oxaliplatin	أوكساليبلاتين	0		اوكساليبلاتين
+Cyclophosphamide	سيكلوفوسفاميد	0		Endoxan,إندوكسان
+Ifosfamide	إيفوسفاميد	0		ايفوسفاميد
+Chlorambucil	كلورامبوسيل	0		Leukeran
+Melphalan	ميلفالان	0		ميلفالان
+Busulfan	بوسولفان	0		بوسولفان
+Dacarbazine	داكاربازين	0		داكاربازين
+Temozolomide	تيموزولوميد	0		Temodal
+Doxorubicin	دوكسوروبيسين	0		Adriamycin
+Epirubicin	إبيروبيسين	0		ابيروبيسين
+Daunorubicin	داونوروبيسين	0		داونوروبيسين
+Idarubicin	إيداروبيسين	0		ايداروبيسين
+Bleomycin	بليوميسين	0		بليوميسين
+Mitomycin	ميتوميسين	0		ميتوميسين
+Fluorouracil	فلورويوراسيل	0		5-FU
+Capecitabine	كابيسيتابين	0		Xeloda,زيلودا
+Gemcitabine	جيمسيتابين	0		Gemzar
+Cytarabine	سيتارابين	0		Ara-C
+Azacitidine	أزاسيتيدين	0		ازاسيتيدين
+Decitabine	ديسيتابين	0		ديسيتابين
+Mercaptopurine	ميركابتوبورين	0		6-MP
+Azathioprine	أزاثيوبرين	0		Imuran,إيميوران
+Mycophenolate Mofetil	ميكوفينولات موفيتيل	0		CellCept,سيلسيبت
+Ciclosporin	سيكلوسبورين	0		Cyclosporine,Sandimmun
+Sirolimus	سيروليموس	0		Rapamune
+Everolimus	إيفيروليموس	0		Afinitor
+Basiliximab	باسيليكسيماب	0		باسيليكسيماب
+Pemetrexed	بيميتريكسيد	0		Alimta
+Fludarabine	فلودارابين	0		فلودارابين
+Cladribine	كلادريبين	0		كلادريبين
+Paclitaxel	باكليتاكسيل	0		Taxol
+Docetaxel	دوسيتاكسيل	0		Taxotere
+Vincristine	فينكريستين	0		فينكريستين
+Vinblastine	فينبلاستين	0		فينبلاستين
+Vinorelbine	فينوريلبين	0		Navelbine
+Etoposide	إيتوبوسيد	0		ايتوبوسيد
+Irinotecan	إيرينوتيكان	0		ايرينوتيكان
+Topotecan	توبوتيكان	0		توبوتيكان
+Tamoxifen	تاموكسيفين	0		Nolvadex
+Anastrozole	أناستروزول	0		Arimidex,أريميدكس
+Exemestane	إيكسيميستان	0		Aromasin
+Fulvestrant	فولفيسترانت	0		Faslodex
+Bicalutamide	بيكالوتاميد	0		Casodex
+Enzalutamide	إنزالوتاميد	0		Xtandi
+Abiraterone	أبيراتيرون	0		Zytiga
+Goserelin	جوسيريلين	0		Zoladex
+Leuprorelin	ليوبروريلين	0		Lupron
+Triptorelin	تريبتوريلين	0		Decapeptyl
+Imatinib	إيماتينيب	0		Glivec,جليفيك
+Dasatinib	داساتينيب	0		Sprycel
+Nilotinib	نيلوتينيب	0		Tasigna
+Erlotinib	إيرلوتينيب	0		Tarceva
+Gefitinib	جيفيتينيب	0		Iressa
+Osimertinib	أوسيميرتينيب	0		Tagrisso
+Sorafenib	سورافينيب	0		Nexavar
+Sunitinib	سونيتينيب	0		Sutent
+Pazopanib	بازوبانيب	0		Votrient
+Lapatinib	لاباتينيب	0		Tykerb
+Palbociclib	بالبوسيكليب	0		Ibrance
+Ribociclib	ريبوسيكليب	0		Kisqali
+Trastuzumab	تراستوزوماب	0		Herceptin,هيرسبتين
+Pertuzumab	بيرتوزوماب	0		Perjeta
+Cetuximab	سيتوكسيماب	0		Erbitux
+Pembrolizumab	بيمبروليزوماب	0		Keytruda
+Nivolumab	نيفولوماب	0		Opdivo
+Atezolizumab	أتيزوليزوماب	0		Tecentriq
+Bortezomib	بورتيزوميب	0		Velcade
+Lenalidomide	ليناليدوميد	0		Revlimid
+Thalidomide	ثاليدوميد	0		ثاليدوميد
+Hydroxycarbamide	هيدروكسي كارباميد	0		Hydroxyurea,Hydrea
+All-Trans Retinoic Acid	تريتينوين فموي	0		ATRA
+Mesna	ميسنا	0		Uromitexan
+Leucovorin	ليوكوفورين	0		Folinic Acid,Calcium Folinate
+Rasburicase	راسبوريكاز	0		راسبوريكاز
+Filgrastim	فيلجراستيم	0		Neupogen
+Pegfilgrastim	بيجفيلجراستيم	0		Neulasta
+Erythropoietin Alfa	إريثروبويتين ألفا	0		Epoetin Alfa,Eprex
+Darbepoetin Alfa	داربيبويتين ألفا	0		Aranesp
+Eltrombopag	إلترومبوباج	0		Revolade
+Romiplostim	روميبلوستيم	0		Nplate
+Deferasirox	ديفيراسيروكس	0		Exjade
+Deferoxamine	ديفيروكسامين	0		Desferal
+Deferiprone	ديفيريبرون	0		ديفيريبرون
+Factor VIII	عامل التخثر الثامن	0		Factor 8
+Factor IX	عامل التخثر التاسع	0		Factor 9
+Activated Charcoal	فحم نشط	0		Charcoal
+Pralidoxime	براليدوكسيم	0		2-PAM
+Physostigmine	فيزوستيجمين	0		فيزوستيجمين
+Methylene Blue	أزرق الميثيلين	0		Methylthioninium
+Dimercaprol	ديميركابرول	0		BAL
+Succimer	سوكسيمير	0		DMSA
+Fomepizole	فوميبيزول	0		فوميبيزول
+Sugammadex Sodium	سوجاماديكس الصوديوم	0		Bridion
+Glatiramer Acetate	أسيتات الجلاتيرامر	0		Copaxone
+Interferon Beta-1a	إنترفيرون بيتا 1أ	0		Avonex,Rebif
+Interferon Beta-1b	إنترفيرون بيتا 1ب	0		Betaferon
+Fingolimod	فينجوليمود	0		Gilenya
+Dimethyl Fumarate	ثنائي ميثيل الفومارات	0		Tecfidera
+Teriflunomide	تيريفلونوميد	0		Aubagio
+Ocrelizumab	أوكريليزوماب	0		Ocrevus
+Natalizumab	ناتاليزوماب	0		Tysabri
+Fampridine	فامبريدين	0		فامبريدين
+Edaravone	إيدارافون	0		إيدارافون
+Riluzole	ريلوزول	0		ريلوزول
+Botulinum Toxin A	توكسين البوتولينوم أ	0		Botox,Dysport
+Baclofen Intrathecal	باكلوفين داخل القراب	0		باكلوفين
+Sodium Oxybate	أوكسيبات الصوديوم	0		اوكسيبات الصوديوم
+Betaine	بيتين	0		بيتين
+Nitisinone	نيتيسينون	0		نيتيسينون
+Miglustat	ميجلوستات	0		ميجلوستات
+Laronidase	لارونيداز	0		لارونيداز
+Imiglucerase	إيميجلوسيريز	0		إيميجلوسيريز
+Iohexol	أيوهيكسول	0		Omnipaque
+Iopamidol	أيوبياميدول	0		Isovue
+Iodixanol	أيوديكسانول	0		Visipaque
+Gadobutrol	جادوبوترول	0		Gadovist
+Gadoteric Acid	حمض الجادوتيريك	0		Dotarem
+Barium Sulfate	كبريتات الباريوم	0		باريوم
+Fluorescein Sodium	فلوريسين الصوديوم	0		فلوريسين
+Tetracaine	تيتراكائين	0		Amethocaine
+Proparacaine	بروباراكائين	0		Alcaine
+Moxifloxacin Ophthalmic	موكسيفلوكساسين عيني	0		Vigamox,فيجاموكس
+Ofloxacin Ophthalmic	أوفلوكساسين عيني	0		Exocin
+Ciprofloxacin Ophthalmic	سيبروفلوكساسين عيني	0		Ciloxan
+Gatifloxacin Ophthalmic	جاتيفلوكساسين عيني	0		Zymar
+Fusidic Acid Ophthalmic	حمض الفيوسيديك عيني	0		Fucithalmic
+Erythromycin Ophthalmic	إريثروميسين عيني	0		إريثروميسين
+Acyclovir Ophthalmic	أسيكلوفير عيني	0		Zovirax Eye
+Ganciclovir Ophthalmic	جانسيكلوفير عيني	0		Virgan
+Cyclosporine Ophthalmic	سيكلوسبورين عيني	0		Restasis
+Lifitegrast	ليفيتيجراست	0		Xiidra
+Brimonidine + Timolol	بريمونيدين + تيمولول	1	Brimonidine|Timolol	Combigan
+Latanoprost + Timolol	لاتانوبروست + تيمولول	1	Latanoprost|Timolol	Xalacom
+Travoprost + Timolol	ترافوبروست + تيمولول	1	Travoprost|Timolol	DuoTrav
+Bimatoprost + Timolol	بيماتوبروست + تيمولول	1	Bimatoprost|Timolol	Ganfort
+Brinzolamide + Timolol	برينزولاميد + تيمولول	1	Brinzolamide|Timolol	Azarga
+Ciprofloxacin + Dexamethasone	سيبروفلوكساسين + ديكساميثازون	1	Ciprofloxacin|Dexamethasone	Ciprodex
+Ciprofloxacin + Hydrocortisone	سيبروفلوكساسين + هيدروكورتيزون	1	Ciprofloxacin|Hydrocortisone	Cipro HC
+Neomycin + Polymyxin B + Hydrocortisone	نيوميسين + بوليميكسين ب + هيدروكورتيزون	1	Neomycin|Polymyxin B|Hydrocortisone	Otosporin
+Lidocaine + Phenazone	ليدوكائين + فينازون	1	Lidocaine|Phenazone	Otocalm
+Docusate Sodium	دوكوسات الصوديوم	0		Waxsol
+Carbamide Peroxide	بيروكسيد الكارباميد	0		بيروكسيد الكارباميد
+Fluticasone + Azelastine	فلوتيكازون + أزيلاستين	1	Fluticasone|Azelastine	Dymista
+Saline Nasal Spray	محلول ملحي أنفي	0		Physiomer,Otrivin Baby
+Sea Water Hypertonic	ماء بحر مفرط التوتر	0		Sinomarin
+Chlorhexidine Oral	كلورهيكسيدين فموي	0		PerioGard
+Benzydamine	بنزيدامين	0		Tantum Verde,تانتم فيردي
+Flurbiprofen Lozenges	فلوربيبروفين أقراص استحلاب	0		Strepsils Intensive
+Amylmetacresol + Dichlorobenzyl Alcohol	أميل ميتاكريسول + ثنائي كلوروبنزيل كحول	1	Amylmetacresol|Dichlorobenzyl Alcohol	Strepsils,ستريبسلز
+Deoxyribonuclease	دي أوكسي ريبونوكلياز	0		Dornase Alfa,Pulmozyme
+Pirfenidone	بيرفينيدون	0		Esbriet
+Nintedanib	نينتيدانيب	0		Ofev
+Bosentan	بوسينتان	0		Tracleer
+Ambrisentan	أمبريسنتان	0		Volibris
+Macitentan	ماسيتنتان	0		Opsumit
+Riociguat	ريوسيجوات	0		Adempas
+Epoprostenol	إيبوبروستينول	0		ايبوبروستينول
+Iloprost	إيلوبروست	0		Ventavis
+Selexipag	سيليكسيباج	0		Uptravi
+Beractant	بيراكتانت	0		Survanta
+Poractant Alfa	بوراكتانت ألفا	0		Curosurf
+Caffeine Citrate	سترات الكافيين	0		Peyona
+Indomethacin IV	إندوميثاسين وريدي	0		إندوميثاسين
+Ibuprofen IV	إيبوبروفين وريدي	0		Pedea
+Dinoprostone	دينوبروستون	0		Prostin E2
+Gemeprost	جيميبروست	0		جيميبروست
+Mifepristone	ميفيبريستون	0		ميفيبريستون
+Ulipristal Acetate	أسيتات الأوليبريستال	0		EllaOne
+Atosiban	أتوسيبان	0		Tractocile
+Ritodrine	ريتودرين	0		ريتودرين
+Carbetocin	كاربيتوسين	0		Pabal
+Ergometrine	إرجومترين	0		إرجومترين
+Raloxifene	رالوكسيفين	0		Evista
+Tibolone	تيبولون	0		Livial
+Dienogest	دينوجيست	0		Visanne
+Ulipristal	أوليبريستال	0		Esmya
+Danazol	دانازول	0		Danatrol
+Ganirelix	جانيريليكس	0		Orgalutran
+Cetrorelix	سيتوريليكس	0		Cetrotide
+Follitropin Alfa	فوليتروبين ألفا	0		Gonal-F
+Follitropin Beta	فوليتروبين بيتا	0		Puregon
+Menotropins	مينوتروبينز	0		Menogon,Merional
+Choriogonadotropin Alfa	كوريوجونادوتروبين ألفا	0		Ovitrelle
+Tadalafil Daily	تادالافيل يومي	0		تادالافيل
+Alprostadil	ألبروستاديل	0		Caverject,Prostin VR
+Finasteride + Minoxidil	فيناستيرايد + مينوكسيديل	1	Finasteride|Minoxidil	فيناستيرايد مينوكسيديل
+Ketoconazole Shampoo	كيتوكونازول شامبو	0		Nizoral Shampoo
+Sertaconazole Cream	سيرتاكونازول كريم	0		Dermofix
+Isoconazole	أيزوكونازول	0		Travogen
+Isoconazole + Diflucortolone	أيزوكونازول + ديفلوكورتولون	1	Isoconazole|Diflucortolone	Travocort
+Mupirocin + Betamethasone	موبيروسين + بيتاميثازون	1	Mupirocin|Betamethasone	موبيروسين بيتاميثازون
+Bacitracin + Polymyxin B	باسيتراسين + بوليميكسين ب	1	Bacitracin|Polymyxin B	Polysporin
+Polymyxin B + Neomycin + Bacitracin	بوليميكسين ب + نيوميسين + باسيتراسين	1	Polymyxin B|Neomycin|Bacitracin	Neosporin
+Clindamycin + Benzoyl Peroxide	كليندامايسين + بنزويل بيروكسيد	1	Clindamycin|Benzoyl Peroxide	Duac
+Erythromycin + Zinc	إريثروميسين + زنك	1	Erythromycin|Zinc	Zineryt
+Tretinoin + Hydroquinone + Fluocinolone	تريتينوين + هيدروكينون + فلوسينولون	1	Tretinoin|Hydroquinone|Fluocinolone	Tri-Luma
+Acitretin	أسيتريتين	0		Neotigason
+Methoxsalen	ميثوكسالين	0		ميثوكسالين
+Dupilumab	دوبيلوماب	0		Dupixent
+Secukinumab	سيكوكينوماب	0		Cosentyx
+Ustekinumab	أوستيكينوماب	0		Stelara
+Ixekizumab	إيكسيكيزوماب	0		Taltz
+Apremilast	أبريميلاست	0		Otezla
+Ruxolitinib	روكسوليتينيب	0		Opzelura,Jakavi
+Imiquimod	إيميكويمود	0		Aldara
+Podophyllotoxin	بودوفيلوتوكسين	0		Condyline
+Trichloroacetic Acid	حمض ثلاثي كلورو الأسيتيك	0		TCA
+Cantharidin	كانثاريدين	0		كانثاريدين
+Minocycline Topical	مينوسيكلين موضعي	0		مينوسيكلين
+Metronidazole Topical	ميترونيدازول موضعي	0		Rozex
+Ivermectin Topical	إيفرمكتين موضعي	0		Soolantra
+Brimonidine Topical	بريمونيدين موضعي	0		Mirvaso
+Mafenide Acetate	أسيتات المافينيد	0		مافينيد
+Octenidine	أوكتينيدين	0		Octenisept
+Polyhexanide	بولي هيكسانيد	0		PHMB
+Chloroxylenol	كلوروكسيلينول	0		Dettol
+Glutaraldehyde	جلوتارالديهايد	0		جلوتارالديهايد
+Sodium Hypochlorite	هيبوكلوريت الصوديوم	0		كلور طبي
+Isopropyl Alcohol	كحول الأيزوبروبيل	0		ايزوبروبيل
+Benzalkonium Chloride	كلوريد البنزالكونيوم	0		بنزالكونيوم
+Cetrimide	سيتريميد	0		Savlon
+Triclosan	تريكلوسان	0		تريكلوسان
+Silver Nitrate	نترات الفضة	0		نترات الفضة
+Ichthammol	إكثامول	0		مرهم أسود
+Allantoin	ألانتوين	0		ألانتوين
+Madecassoside	ماديكاسوسيد	0		سيكا
+Beta-Sitosterol	بيتا سيتوستيرول	0		MEBO,ميبو
+Dimethicone	دايميثيكون	0		دايميثيكون
+Petrolatum	فازلين طبي	0		White Soft Paraffin
+Lanolin	لانولين	0		لانولين
+Crotamiton + Hydrocortisone	كروتاميتون + هيدروكورتيزون	1	Crotamiton|Hydrocortisone	Eurax HC
+Fluocinolone Acetonide	فلوسينولون أسيتونيد	0		Synalar
+Fluticasone Cream	فلوتيكازون كريم	0		Cutivate
+Desonide	ديسونيد	0		ديسونيد
+Hydrocortisone Butyrate	هيدروكورتيزون بيوتيرات	0		Locoid
+Prednicarbate	بريدنيكاربات	0		Dermatop
+Alclometasone	ألكلوميثازون	0		ألكلوميثازون
+Diflucortolone	ديفلوكورتولون	0		ديفلوكورتولون
+Halobetasol	هالوبيتازول	0		هالوبيتازول
+Desoximetasone	ديسوكسيميثازون	0		ديسوكسيميثازون
+Methylprednisolone Aceponate	ميثيل بريدنيزولون أسيبونات	0		Advantan
+Calcitriol Topical	كالسيتريول موضعي	0		Silkis
+Dithranol	ديثرانول	0		Anthralin
+Tazarotene	تازاروتين	0		تازاروتين
+Efinaconazole	إيفيناكونازول	0		ايفيناكونازول
+Tavaborole	تافابورول	0		تافابورول
+Luliconazole	لوليكونازول	0		لوليكونازول
+Sertaconazole Nitrate	نترات السيرتاكونازول	0		سيرتاكونازول
+Butenafine	بوتينافين	0		بوتينافين
+Undecylenic Acid	حمض الأنديسيلينيك	0		انديسيلينيك
+Miconazole Oral Gel	ميكونازول جل فموي	0		Daktarin Oral
+Chlorhexidine + Benzydamine	كلورهيكسيدين + بنزيدامين	1	Chlorhexidine|Benzydamine	مضمضة كلورهيكسيدين
+Fluoride Sodium	فلوريد الصوديوم	0		فلوريد
+Potassium Nitrate	نترات البوتاسيوم	0		نترات البوتاسيوم
+Eugenol	أوجينول	0		زيت القرنفل
+Articaine + Epinephrine	أرتيكائين + إبينفرين	1	Articaine|Epinephrine	مخدر أسنان
+Mepivacaine + Epinephrine	ميبيفاكائين + إبينفرين	1	Mepivacaine|Epinephrine	مخدر أسنان
+Prilocaine	بريلوكائين	0		بريلوكائين
+Ropivacaine HCl	روبيفاكائين هيدروكلوريد	0		Naropin
+Levobupivacaine	ليفوبوبيفاكائين	0		Chirocaine
+Bupivacaine + Glucose	بوبيفاكائين + جلوكوز	1	Bupivacaine|Glucose	Heavy Marcaine
+Rocuronium Bromide	بروميد الروكورونيوم	0		Esmeron
+Pancuronium	بانكورونيوم	0		بانكورونيوم
+Mivacurium	ميفاكوريوم	0		ميفاكوريوم
+Edrophonium	إيدروفونيوم	0		إيدروفونيوم
+Glycopyrrolate	جليكوبيرولات	0		Robinul
+Scopolamine	سكوبولامين	0		هيوسين
+Pilocarpine Oral	بيلوكاربين فموي	0		Salagen
+Physostigmine Salicylate	ساليسيلات الفيزوستيجمين	0		فيزوستيجمين
+Tropicamide + Phenylephrine	تروبيكاميد + فينيليفرين	1	Tropicamide|Phenylephrine	موسع حدقة
+Cyclopentolate HCl	سيكلوبنتولات هيدروكلوريد	0		Cyclogyl
+Homatropine	هوماتروبين	0		هوماتروبين
+Diclofenac Ophthalmic	ديكلوفيناك عيني	0		Voltaren Ophtha
+Bromfenac	برومفيناك	0		برومفيناك
+Olopatadine + Mometasone	أولوباتادين + موميتازون	1	Olopatadine|Mometasone	Ryaltris
+Emedastine	إيميداستين	0		Emadine
+Epinastine	إيبيناستين	0		Elestat
+Alcaftadine	ألكافتادين	0		Lastacaft
+Lodoxamide	لودوكساميد	0		Alomide
+Naphazoline + Pheniramine	نافازولين + فينيرامين	1	Naphazoline|Pheniramine	Naphcon-A
+Naphazoline + Antazoline	نافازولين + أنتازولين	1	Naphazoline|Antazoline	Spersallerg
+Tetryzoline	تيتريزولين	0		تيتريزولين
+Dextran + Hypromellose	ديكستران + هيبروميلوز	1	Dextran|Hypromellose	Tears Naturale
+Polyvinyl Alcohol	بولي فينيل الكحول	0		دموع صناعية
+Povidone Ophthalmic	بوفيدون عيني	0		قطرة مرطبة
+Carbomer	كاربومر	0		Viscotears,Liposic
+Trehalose + Sodium Hyaluronate	تريهالوز + هيالورونات الصوديوم	1	Trehalose|Sodium Hyaluronate	Thealoz Duo
+Vitamin A Ophthalmic	فيتامين أ عيني	0		VitA-POS
+Sodium Chloride Hypertonic Eye	كلوريد الصوديوم عيني مفرط التوتر	0		Muro 128
+Netarsudil	نيتارسوديل	0		نيتارسوديل
+Tafluprost	تافلوبروست	0		تافلوبروست
+Betaxolol	بيتاكسولول	0		Betoptic
+Carteolol	كارتيولول	0		كارتيولول
+Levobunolol	ليفوبونولول	0		ليفوبونولول
+Apraclonidine	أبراكلونيدين	0		أبراكلونيدين
+Pilocarpine + Timolol	بيلوكاربين + تيمولول	1	Pilocarpine|Timolol	بيلوكاربين تيمولول
+Dipivefrin	ديبيفيفرين	0		ديبيفيفرين
+Echothiophate	إيكوثيوفات	0		إيكوثيوفات
+Verteporfin	فيرتيبورفين	0		فيرتيبورفين
+Faricimab	فاريسيماب	0		Vabysmo
+Brolucizumab	برولوسيزوماب	0		Beovu
+Pegaptanib	بيجابتانيب	0		بيجابتانيب
+Ocriplasmin	أوكريبلازمين	0		أوكريبلازمين
+Cysteamine	سيستامين	0		سيستامين
+Cenicriviroc	سينيكريفيروك	0		سينيكريفيروك
+Elbasvir + Grazoprevir	إلباسفير + جرازوبريفير	1	Elbasvir|Grazoprevir	Zepatier
+Glecaprevir + Pibrentasvir	جليكابريفير + بيبرينتاسفير	1	Glecaprevir|Pibrentasvir	Mavyret
+Sofosbuvir + Velpatasvir + Voxilaprevir	سوفوسبوفير + فيلباتاسفير + فوكسيلابريفير	1	Sofosbuvir|Velpatasvir|Voxilaprevir	Vosevi
+Bictegravir + Emtricitabine + Tenofovir Alafenamide	بيكتيجرافير + إمتريسيتابين + تينوفوفير	1	Bictegravir|Emtricitabine|Tenofovir Alafenamide	Biktarvy
+Abacavir + Dolutegravir + Lamivudine	أباكافير + دولوتيجرافير + لاميفودين	1	Abacavir|Dolutegravir|Lamivudine	Triumeq
+Dolutegravir + Lamivudine	دولوتيجرافير + لاميفودين	1	Dolutegravir|Lamivudine	Dovato
+Tenofovir + Emtricitabine	تينوفوفير + إمتريسيتابين	1	Tenofovir Disoproxil|Emtricitabine	Truvada
+Tenofovir + Lamivudine + Dolutegravir	تينوفوفير + لاميفودين + دولوتيجرافير	1	Tenofovir Disoproxil|Lamivudine|Dolutegravir	TLD
+Rilpivirine	ريلبيفيرين	0		ريلبيفيرين
+Doravirine	دورافيرين	0		دورافيرين
+Maraviroc	مارافيروك	0		مارافيروك
+Cobicistat	كوبيسيستات	0		كوبيسيستات
+Elvitegravir	إلفيتيجرافير	0		إلفيتيجرافير
+Fosamprenavir	فوسأمبيرينافير	0		فوسأمبيرينافير
+Tipranavir	تيبرانافير	0		تيبرانافير
+Saquinavir	ساكوينافير	0		ساكوينافير
+Indinavir	إندينافير	0		إندينافير
+Nelfinavir	نيلفينافير	0		نيلفينافير
+Enfuvirtide	إنفوفيرتيد	0		إنفوفيرتيد
+Cabotegravir	كابوتيجرافير	0		كابوتيجرافير
+Lenacapavir	ليناكابافير	0		ليناكابافير
+Baloxavir Marboxil	بالوكسافير ماربوكسيل	0		Xofluza
+Peramivir	بيراميفير	0		بيراميفير
+Amantadine Antiviral	أمانتادين مضاد فيروسات	0		أمانتادين
+Rimantadine	ريمانتادين	0		ريمانتادين
+Brincidofovir	برينسيدوفوفير	0		برينسيدوفوفير
+Cidofovir	سيدوفوفير	0		سيدوفوفير
+Foscarnet	فوسكارنت	0		فوسكارنت
+Letermovir	ليتيرموفير	0		Prevymis
+Maribavir	ماريبافير	0		ماريبافير
+Inosine Pranobex	إينوزين برانوبكس	0		Isoprinosine
+Interferon Alfa-2a	إنترفيرون ألفا 2أ	0		إنترفيرون ألفا
+Interferon Alfa-2b	إنترفيرون ألفا 2ب	0		إنترفيرون ألفا
+Peginterferon Alfa-2a	بيج إنترفيرون ألفا 2أ	0		Pegasys
+Peginterferon Alfa-2b	بيج إنترفيرون ألفا 2ب	0		PegIntron
+Simeprevir	سيميبريفير	0		سيميبريفير
+Adefovir	أديفوفير	0		أديفوفير
+Telbivudine	تيلبيفودين	0		تيلبيفودين
+Stavudine	ستافودين	0		ستافودين
+Didanosine	ديدانوزين	0		ديدانوزين
+Etravirine	إترافيرين	0		إترافيرين
+Neomycin Sulfate	كبريتات النيوميسين	0		نيوميسين
+Rifapentine	ريفابنتين	0		ريفابنتين
+Cycloserine	سيكلوسيرين	0		سيكلوسيرين
+Terizidone	تيريزيدون	0		تيريزيدون
+Ethionamide	إيثيوناميد	0		إيثيوناميد
+Prothionamide	بروثيوناميد	0		بروثيوناميد
+Para-Aminosalicylic Acid	حمض بارا أمينوساليسيليك	0		PAS
+Pretomanid	بريتومانيد	0		بريتومانيد
+Capreomycin	كابريوميسين	0		كابريوميسين
+Viomycin	فيوميسين	0		فيوميسين
+Clofazimine Oral	كلوفازيمين فموي	0		Lamprene
+Minocycline Oral	مينوسيكلين فموي	0		Minocin
+Sarecycline	ساريسيكلين	0		ساريسيكلين
+Eravacycline	إيرافاسيكلين	0		إيرافاسيكلين
+Omadacycline	أوماداسيكلين	0		أوماداسيكلين
+Plazomicin	بلازوميسين	0		بلازوميسين
+Isepamicin	إيسيباميسين	0		إيسيباميسين
+Dibekacin	ديبيكاسين	0		ديبيكاسين
+Ribostamycin	ريبوستاميسين	0		ريبوستاميسين
+Fradiomycin	فراديوميسين	0		فراديوميسين
+Sisomicin	سيسوميسين	0		سيسوميسين
+Dalbavancin	دالبافانسين	0		دالبافانسين
+Oritavancin	أوريتافانسين	0		أوريتافانسين
+Telavancin	تيلافانسين	0		تيلافانسين
+Ramoplanin	راموبلانين	0		راموبلانين
+Quinupristin + Dalfopristin	كوينوبريستين + دالفوبريستين	1	Quinupristin|Dalfopristin	Synercid
+Lefamulin	ليفامولين	0		ليفامولين
+Pristinamycin	بريستيناميسين	0		بريستيناميسين
+Fusidate Sodium	فيوسيدات الصوديوم	0		Fucidin
+Rifamycin	ريفاميسين	0		Rifocin
+Spiramycin Oral	سبيراميسين فموي	0		سبيراميسين
+Troleandomycin	ترولياندوميسين	0		ترولياندوميسين
+Midecamycin	ميديكاميسين	0		ميديكاميسين
+Miocamycin	ميوكاميسين	0		ميوكاميسين
+Rokitamycin	روكيتاميسين	0		روكيتاميسين
+Solithromycin	سوليثرومايسين	0		سوليثرومايسين
+Flurithromycin	فلوريثرومايسين	0		فلوريثرومايسين
+Dirithromycin	ديريثرومايسين	0		ديريثرومايسين
+Cethromycin	سيثرومايسين	0		سيثرومايسين
+Cefiderocol	سيفيديروكول	0		Fetroja
+Ceftobiprole	سيفتوبيبرول	0		سيفتوبيبرول
+Cefoselis	سيفوسيليس	0		سيفوسيليس
+Cefozopran	سيفوزوبران	0		سيفوزوبران
+Cefodizime	سيفوديزيم	0		سيفوديزيم
+Cefbuperazone	سيفبوبيرازون	0		سيفبوبيرازون
+Cefminox	سيفمينوكس	0		سيفمينوكس
+Cefotiam	سيفوتيام	0		سيفوتيام
+Cefcapene	سيفكابين	0		سيفكابين
+Cefteram	سيفتيرام	0		سيفتيرام
+Cefpodoxime Proxetil	سيفبودوكسيم بروكسيتيل	0		سيفبودوكسيم
+Cefuroxime Axetil	سيفوروكسيم أكسيتيل	0		زينات
+Cefuroxime Sodium	سيفوروكسيم الصوديوم	0		زيناسيف
+Cefotaxime Sodium	سيفوتاكسيم الصوديوم	0		كلافوران
+Ceftriaxone Sodium	سيفترياكسون الصوديوم	0		روسيفين
+Cefepime HCl	سيفيبيم هيدروكلوريد	0		ماكسيبيم
+Ceftazidime Pentahydrate	سيفتازيديم	0		فورتوم
+Imipenem + Cilastatin + Relebactam	إيميبينيم + سيلاستاتين + ريليباكتام	1	Imipenem|Cilastatin|Relebactam	Recarbrio
+Meropenem + Vaborbactam	ميروبينيم + فابورباكتام	1	Meropenem|Vaborbactam	Vabomere
+Biapenem	بيابينيم	0		بيابينيم
+Panipenem	بانيبينيم	0		بانيبينيم
+Tebipenem	تيبيبينيم	0		تيبيبينيم
+Sulopenem	سولوبينيم	0		سولوبينيم
+Aztreonam + Avibactam	أزتريونام + أفيباكتام	1	Aztreonam|Avibactam	Emblaveo
+Mecillinam	ميسيلينام	0		ميسيلينام
+Pivmecillinam	بيفميسيلينام	0		Selexid
+Temocillin	تيموسيلين	0		تيموسيلين
+Mezlocillin	ميزلوسيلين	0		ميزلوسيلين
+Azlocillin	أزلوسيلين	0		أزلوسيلين
+Carbenicillin	كاربينيسيلين	0		كاربينيسيلين
+Nafcillin	نافسيلين	0		نافسيلين
+Sultamicillin	سولتاميسيلين	0		Unasyn Oral
+Amoxicillin Sodium	أموكسيسيلين الصوديوم	0		أموكسيسيلين
+Ampicillin Sodium	أمبيسيلين الصوديوم	0		أمبيسيلين
+Bacampicillin	باكامبيسيلين	0		باكامبيسيلين
+Pivampicillin	بيفامبيسيلين	0		بيفامبيسيلين
+Talampicillin	تالامبيسيلين	0		تالامبيسيلين
+Metampicillin	ميتامبيسيلين	0		ميتامبيسيلين
+Epicillin	إبيسيلين	0		إبيسيلين
+Hetacillin	هيتاسيلين	0		هيتاسيلين
+Ciclacillin	سيكلاسيلين	0		سيكلاسيلين
+Fosfomycin Trometamol	فوسفوميسين تروميتامول	0		Monurol
+Nitroxoline	نيتروكسولين	0		نيتروكسولين
+Methenamine Hippurate	ميثينامين هيبورات	0		Hiprex
+Cinoxacin	سينوكساسين	0		سينوكساسين
+Pipemidic Acid	حمض البيبميديك	0		Pipram
+Rosoxacin	روسوكساسين	0		روسوكساسين
+Fleroxacin	فليروكساسين	0		فليروكساسين
+Rufloxacin	روفلوكساسين	0		روفلوكساسين
+Grepafloxacin	جريبافلوكساسين	0		جريبافلوكساسين
+Pazufloxacin	بازوفلوكساسين	0		بازوفلوكساسين
+Nadifloxacin	ناديفلوكساسين	0		ناديفلوكساسين
+Sulfamethizole	سلفاميثيزول	0		سلفاميثيزول
+Sulfadimidine	سلفاديميدين	0		سلفاديميدين
+Sulfacetamide	سلفاسيتاميد	0		سلفاسيتاميد
+Sulfapyridine	سلفابيريدين	0		سلفابيريدين
+Sulfisoxazole	سلفايزوكسازول	0		سلفايزوكسازول
+Sulfamethoxypyridazine	سلفاميثوكسي بيريدازين	0		سلفاميثوكسي
+Phthalylsulfathiazole	فثاليل سلفاثيازول	0		فثاليل سلفاثيازول
+Succinylsulfathiazole	ساكسينيل سلفاثيازول	0		ساكسينيل سلفاثيازول
+Dapsone + Pyrimethamine	دابسون + بيريميثامين	1	Dapsone|Pyrimethamine	Maloprim
+Trimethoprim + Sulfadiazine	تريميثوبريم + سلفاديازين	1	Trimethoprim|Sulfadiazine	تريميثوبريم سلفاديازين
+Budesonide + Glycopyrronium + Formoterol	بوديسونيد + جليكوبيرونيوم + فورموتيرول	1	Budesonide|Glycopyrronium|Formoterol	Trixeo
+Fluticasone + Umeclidinium + Vilanterol	فلوتيكازون + أوميكليدينيوم + فيلانتيرول	1	Fluticasone|Umeclidinium|Vilanterol	Trelegy
+Beclometasone + Formoterol + Glycopyrronium	بيكلوميثازون + فورموتيرول + جليكوبيرونيوم	1	Beclometasone|Formoterol|Glycopyrronium	Trimbow
+Fluticasone + Vilanterol	فلوتيكازون + فيلانتيرول	1	Fluticasone|Vilanterol	Relvar
+Indacaterol	إنداكاتيرول	0		Onbrez
+Indacaterol + Glycopyrronium	إنداكاتيرول + جليكوبيرونيوم	1	Indacaterol|Glycopyrronium	Ultibro
+Olodaterol	أولوداتيرول	0		أولوداتيرول
+Tiotropium + Olodaterol	تيوتروبيوم + أولوداتيرول	1	Tiotropium|Olodaterol	Spiolto
+Vilanterol + Umeclidinium	فيلانتيرول + أوميكليدينيوم	1	Vilanterol|Umeclidinium	Anoro
+Aclidinium Bromide	بروميد الأكلدينيوم	0		Bretaris
+Revefenacin	ريفيفيناسين	0		ريفيفيناسين
+Benralizumab	بينراليزوماب	0		Fasenra
+Mepolizumab	ميبوليزوماب	0		Nucala
+Reslizumab	ريسليزوماب	0		Cinqair
+Tezepelumab	تيزيبيلوماب	0		Tezspire
+Mometasone + Formoterol	موميتازون + فورموتيرول	1	Mometasone|Formoterol	Dulera
+Mometasone + Indacaterol	موميتازون + إنداكاتيرول	1	Mometasone|Indacaterol	Atectura
+Montelukast + Levocetirizine	مونتيلوكاست + ليفوسيتيريزين	1	Montelukast|Levocetirizine	مونتيلوكاست ليفوسيتيريزين
+Montelukast + Fexofenadine	مونتيلوكاست + فيكسوفينادين	1	Montelukast|Fexofenadine	مونتيلوكاست فيكسوفينادين
+Montelukast + Desloratadine	مونتيلوكاست + ديسلوراتادين	1	Montelukast|Desloratadine	مونتيلوكاست ديسلوراتادين
+Loratadine + Pseudoephedrine	لوراتادين + سودوإيفيدرين	1	Loratadine|Pseudoephedrine	Clarinase,كلارينيز
+Cetirizine + Pseudoephedrine	سيتيريزين + سودوإيفيدرين	1	Cetirizine|Pseudoephedrine	Zyrtec-D
+Fexofenadine + Pseudoephedrine	فيكسوفينادين + سودوإيفيدرين	1	Fexofenadine|Pseudoephedrine	Telfast-D
+Desloratadine + Pseudoephedrine	ديسلوراتادين + سودوإيفيدرين	1	Desloratadine|Pseudoephedrine	Aerius-D
+Ibuprofen + Pseudoephedrine	إيبوبروفين + سودوإيفيدرين	1	Ibuprofen|Pseudoephedrine	Brufen Flu
+Naproxen + Esomeprazole	نابروكسين + إيزوميبرازول	1	Naproxen|Esomeprazole	Vimovo
+Aspirin + Omeprazole	أسبرين + أوميبرازول	1	Aspirin|Omeprazole	Yosprala
+Celecoxib + Amlodipine	سيليكوكسيب + أملوديبين	1	Celecoxib|Amlodipine	Consensi
+Sumatriptan + Naproxen	سوماتريبتان + نابروكسين	1	Sumatriptan|Naproxen	Treximet
+Ergotamine + Caffeine	إرجوتامين + كافيين	1	Ergotamine|Caffeine	Cafergot
+Isometheptene + Dichloralphenazone + Paracetamol	أيزوميثبتين + باراسيتامول	1	Isometheptene|Dichloralphenazone|Paracetamol	Midrin
+Erenumab	إيرينوماب	0		Aimovig
+Fremanezumab	فريمانيزوماب	0		Ajovy
+Galcanezumab	جالكانيزوماب	0		Emgality
+Rimegepant	ريميجيبانت	0		Nurtec
+Ubrogepant	أوبروجيبانت	0		Ubrelvy
+Atogepant	أتوجيبانت	0		Qulipta
+Lasmiditan	لاسميديتان	0		Reyvow
+Buprenorphine + Naloxone	بوبرينورفين + نالوكسون	1	Buprenorphine|Naloxone	Suboxone
+Varenicline	فارينيكلين	0		Champix
+Nicotine	نيكوتين	0		Nicorette
+Acamprosate	أكامبروسات	0		أكامبروسات
+Disulfiram	ديسولفيرام	0		Antabuse
+Bacillus Clausii	باسيلوس كلوسي	0		Enterogermina,إنتروجرمينا
+Saccharomyces Boulardii	ساكارومايسس بولاردي	0		Ultra-Levure
+Lactobacillus Acidophilus	لاكتوباسيلس أسيدوفيلس	0		بروبيوتيك
+Bifidobacterium Lactis	بيفيدوباكتيريوم لاكتيس	0		بروبيوتيك
+Rifaximin + Neomycin	ريفاكسيمين + نيوميسين	1	Rifaximin|Neomycin	ريفاكسيمين نيوميسين
+Amoxicillin + Clarithromycin + Omeprazole	أموكسيسيلين + كلاريثروميسين + أوميبرازول	1	Amoxicillin|Clarithromycin|Omeprazole	علاج جرثومة المعدة
+Bismuth + Metronidazole + Tetracycline	بزموت + ميترونيدازول + تتراسيكلين	1	Bismuth Subcitrate|Metronidazole|Tetracycline	Pylera,بايليرا
+Linaclotide	ليناكلوتيد	0		Constella
+Lubiprostone	لوبيبروستون	0		Amitiza
+Plecanatide	بليكاناتيد	0		Trulance
+Tenapanor	تينابانور	0		Ibsrela
+Eluxadoline	إلوكسادولين	0		Viberzi
+Alosetron	ألوسيترون	0		ألوسيترون
+Cholestyramine Light	كوليستيرامين	0		Questran
+Colesevelam	كوليسيفيلام	0		Welchol
+Colestipol	كوليستيبول	0		كوليستيبول
+Obeticholic Acid	حمض الأوبيتيكوليك	0		Ocaliva
+Vedolizumab	فيدوليزوماب	0		Entyvio
+Golimumab	جوليموماب	0		Simponi
+Certolizumab Pegol	سيرتوليزوماب بيجول	0		Cimzia
+Risankizumab	ريسانكيزوماب	0		Skyrizi
+Mirikizumab	ميريكيزوماب	0		ميريكيزوماب
+Upadacitinib	أوباداسيتينيب	0		Rinvoq
+Filgotinib	فيلجوتينيب	0		Jyseleca
+Ozanimod	أوزانيمود	0		Zeposia
+Etrasimod	إتراسيمود	0		إتراسيمود
+Teduglutide	تيدوجلوتيد	0		Revestive
+Terlipressin	تيرليبريسين	0		Glypressin
+Somatostatin	سوماتوستاتين	0		سوماتوستاتين
+Lanreotide	لانريوتيد	0		Somatuline
+Pasireotide	باسيريوتيد	0		Signifor
+Pegvisomant	بيجفيسومانت	0		Somavert
+Diazoxide	ديازوكسيد	0		ديازوكسيد
+Tolvaptan	تولفابتان	0		Samsca
+Conivaptan	كونيفابتان	0		كونيفابتان
+Fludrocortisone Acetate	أسيتات الفلودروكورتيزون	0		فلودروكورتيزون
+Hydrocortisone Sodium Succinate	هيدروكورتيزون صوديوم سوكسينات	0		Solu-Cortef
+Methylprednisolone Sodium Succinate	ميثيل بريدنيزولون صوديوم سوكسينات	0		Solu-Medrol
+Dexamethasone Sodium Phosphate	ديكساميثازون صوديوم فوسفات	0		ديكساميثازون
+Triamcinolone Hexacetonide	تريامسينولون هيكسأسيتونيد	0		تريامسينولون
+Betamethasone Dipropionate	بيتاميثازون ديبروبيونات	0		ديبروفوس
+Betamethasone Sodium Phosphate	بيتاميثازون صوديوم فوسفات	0		بيتاميثازون
+Cortisone Acetate	أسيتات الكورتيزون	0		كورتيزون
+Cosyntropin	كوسينتروبين	0		Synacthen
+Metyrapone	ميتيرابون	0		ميتيرابون
+Mitotane	ميتوتان	0		ميتوتان
+Osilodrostat	أوسيلودروستات	0		أوسيلودروستات
+Sildenafil Pulmonary	سيلدينافيل لارتفاع ضغط الرئة	0		Revatio
+Tadalafil Pulmonary	تادالافيل لارتفاع ضغط الرئة	0		Adcirca
+Calcium Polystyrene Sulfonate	بولي ستيرين سلفونات الكالسيوم	0		Resonium
+Sodium Zirconium Cyclosilicate	سيكلوسيليكات الزركونيوم الصوديوم	0		Lokelma
+Patiromer	باتيرومير	0		Veltassa
+Sevelamer	سيفيلامير	0		Renvela
+Lanthanum Carbonate	كربونات اللانثانوم	0		Fosrenol
+Calcium Acetate	أسيتات الكالسيوم	0		PhosLo
+Paricalcitol	باريكالسيتول	0		Zemplar
+Doxercalciferol	دوكسيركالسيفيرول	0		دوكسيركالسيفيرول
+Etelcalcetide	إيتيلكالسيتيد	0		Parsabiv
+Febuxostat + Colchicine	فيبوكسوستات + كولشيسين	1	Febuxostat|Colchicine	فيبوكسوستات كولشيسين
+Allopurinol + Lesinurad	ألوبيورينول + ليسينوراد	1	Allopurinol|Lesinurad	Zurampic
+Pegloticase	بيجلوتيكاز	0		Krystexxa
+Anakinra	أناكينرا	0		Kineret
+Canakinumab	كاناكينوماب	0		Ilaris
+Sarilumab	ساريلوماب	0		Kevzara
+Abatacept	أباتاسيبت	0		Orencia
+Belimumab	بيليموماب	0		Benlysta
+Anifrolumab	أنيفرولوماب	0		Saphnelo
+Voclosporin	فوكلوسبورين	0		فوكلوسبورين
+Eculizumab	إيكوليزوماب	0		Soliris
+Ravulizumab	رافوليزوماب	0		Ultomiris
+C1 Esterase Inhibitor	مثبط C1 إستراز	0		Berinert
+Icatibant	إيكاتيبانت	0		Firazyr
+Lanadelumab	لاناديلوماب	0		Takhzyro
+Nusinersen	نوسينيرسن	0		Spinraza
+Risdiplam	ريسديبلام	0		Evrysdi
+Onasemnogene Abeparvovec	أوناسيمنوجين أبيبارفوفيك	0		Zolgensma
+Human Normal Immunoglobulin	جلوبولين مناعي بشري وريدي	0		IVIG
+Albumin 20%	ألبومين بشري 20%	0		ألبومين 20%
+Fresh Frozen Plasma	بلازما طازجة مجمدة	0		FFP
+Potassium Phosphate	فوسفات البوتاسيوم	0		فوسفات البوتاسيوم
+Sodium Glycerophosphate	جليسيروفوسفات الصوديوم	0		جليسيروفوسفات
+Calcium Chloride	كلوريد الكالسيوم	0		كلوريد الكالسيوم
+Magnesium Hydroxide	هيدروكسيد المغنيسيوم	0		حليب المغنيسيا
+Sodium Citrate	سترات الصوديوم	0		سترات الصوديوم
+Sodium Thiosulfate	ثيوكبريتات الصوديوم	0		ثيوكبريتات
+Sodium Nitrite	نتريت الصوديوم	0		نتريت الصوديوم
+Hydroxocobalamin	هيدروكسوكوبالامين	0		Cyanokit
+Glucarpidase	جلوكابيداز	0		جلوكابيداز
+Penicillamine	بنيسيلامين	0		Cuprimine
+Trientine	تريينتين	0		تريينتين
+Edetate Calcium Disodium	إديتات الكالسيوم ثنائي الصوديوم	0		EDTA
+Prussian Blue	الأزرق البروسي	0		الأزرق البروسي
+Acetylcysteine IV	أسيتيل سيستئين وريدي	0		Parvolex
+Atropine Sulfate	كبريتات الأتروبين	0		أتروبين
+Lipid Emulsion 20%	مستحلب دهني 20%	0		Intralipid
+Amino Acids IV	أحماض أمينية وريدية	0		Aminoven
+Trace Elements IV	عناصر نادرة وريدية	0		Addaven
+Water for Injection	ماء للحقن	0		WFI
+Glucose 5%	جلوكوز 5%	0		D5W
+Glucose 10%	جلوكوز 10%	0		D10W
+Glucose 50%	جلوكوز 50%	0		D50W
+Dextrose + Sodium Chloride	دكستروز + كلوريد الصوديوم	1	Dextrose|Sodium Chloride	DNS,GNS
+Ringer Solution	محلول رينجر	0		رينجر
+Hartmann Solution	محلول هارتمان	0		هارتمان
+Hydroxyethyl Starch	هيدروكسي إيثيل ستارش	0		Voluven
+Gelatin Succinylated	جيلاتين سكسينيل	0		Gelofusine
+Dextran 40	ديكستران 40	0		ديكستران
+Potassium Chloride Concentrate	كلوريد البوتاسيوم المركز	0		KCl
+Sodium Chloride 3%	كلوريد الصوديوم 3%	0		محلول ملحي مفرط التوتر
+Sodium Chloride 0.45%	كلوريد الصوديوم 0.45%	0		Half Normal Saline
+L-Arginine	إل-أرجينين	0		أرجينين
+L-Glutamine	إل-جلوتامين	0		جلوتامين
+L-Lysine	إل-ليسين	0		ليسين
+L-Ornithine L-Aspartate	إل-أورنيثين إل-أسبارتات	1	L-Ornithine|L-Aspartate	Hepa-Merz
+Taurine	تورين	0		تورين
+Melatonin + Magnesium	ميلاتونين + مغنيسيوم	1	Melatonin|Magnesium	ميلاتونين مغنيسيوم
+Vitamin D3 + Vitamin K2	فيتامين د3 + فيتامين ك2	1	Cholecalciferol|Menaquinone	د3 ك2
+Magnesium Glycinate	جليسينات المغنيسيوم	0		مغنيسيوم جليسينات
+Magnesium Citrate	سترات المغنيسيوم	0		مغنيسيوم سترات
+Zinc Gluconate	جلوكونات الزنك	0		زنك جلوكونات
+Zinc Picolinate	بيكولينات الزنك	0		زنك بيكولينات
+Selenium	سيلينيوم	0		سيلينيوم
+Chromium Picolinate	بيكولينات الكروميوم	0		كروميوم
+Copper Gluconate	جلوكونات النحاس	0		نحاس
+Potassium Iodide	يوديد البوتاسيوم	0		يود
+Ferric Hydroxide	هيدروكسيد الحديديك	0		حديد
+Inositol	إينوزيتول	0		Myo-Inositol
+Alpha-Lipoic Acid	حمض ألفا ليبويك	0		Thiotacid,ثيوتاسيد
+Benfotiamine	بينفوتيامين	0		Milgamma,ميلجا
+Ginkgo Biloba	خلاصة الجنكة بيلوبا	0		Tebonin,تانكان
+Silymarin + Vitamin E	سيليمارين + فيتامين هـ	1	Silymarin|Tocopherol	سيليمارين فيتامين هـ
+Saw Palmetto	بالميتو المنشارية	0		Permixon
+Cranberry Extract	خلاصة التوت البري	0		Cranberry
+Evening Primrose Oil	زيت زهرة الربيع المسائية	0		EPO
+Cod Liver Oil	زيت كبد الحوت	0		كود ليفر
+Fish Oil	زيت السمك	0		أوميغا 3
+Collagen	كولاجين	0		كولاجين
+Hyaluronic Acid Oral	حمض الهيالورونيك فموي	0		هيالورونيك
+Spirulina	سبيرولينا	0		سبيرولينا
+Royal Jelly	غذاء ملكات النحل	0		رويال جيلي
+Ginseng	جينسنج	0		جينسنج
+Propolis	عكبر (بروبوليس)	0		بروبوليس
+Curcumin	كركمين	0		كركمين
+Resveratrol	ريسفيراترول	0		ريسفيراترول
+Melatonin + Valerian	ميلاتونين + فاليريان	1	Melatonin|Valerian	نوم
+Passiflora Extract	خلاصة زهرة الآلام	0		باسيفلورا
+St John's Wort	عشبة القديس يوحنا	0		هايبركم
+Valerian Root	جذور الناردين	0		فاليريان
+Echinacea	إيكيناسيا	0		إيكيناسيا
+Elderberry	البيلسان الأسود	0		إلدربيري
+Senna + Docusate	سنا + دوكوسات	1	Senna|Docusate	ملين
+Lactitol	لاكتيتول	0		لاكتيتول
+Liquid Paraffin	بارافين سائل	0		زيت البرافين
+Castor Oil	زيت الخروع	0		زيت الخروع
+Psyllium + Senna	سيليوم + سنا	1	Psyllium|Senna	ملين
+Activated Charcoal + Simethicone	فحم نشط + سيميثيكون	1	Activated Charcoal|Simethicone	Eucarbon
+Fennel + Dill + Simethicone	شمر + شبت + سيميثيكون	1	Fennel|Dill|Simethicone	ماء غريب
+Pepermint Oil	زيت النعناع	0		Colpermin
+Hyoscine Hydrobromide	هيوسين هيدروبروميد	0		دوار السفر
+Pipenzolate Methylbromide	بيبينزولات ميثيل بروميد	0		بيبينزولات
+Clidinium + Chlordiazepoxide	كليدينيوم + كلورديازيبوكسيد	1	Clidinium|Chlordiazepoxide	Librax,ليبراكس
+Pirenzepine	بيرينزيبين	0		بيرينزيبين
+Rebamipide	ريباميبيد	0		Mucosta
+Teprenone	تيبرينون	0		تيبرينون
+Sodium Alginate	ألجينات الصوديوم	0		ألجينات
+Calcium Carbonate + Magnesium Carbonate	كربونات الكالسيوم + كربونات المغنيسيوم	1	Calcium Carbonate|Magnesium Carbonate	Rennie,ريني
+Magaldrate	ماجالدرات	0		ماجالدرات
+Magaldrate + Simethicone	ماجالدرات + سيميثيكون	1	Magaldrate|Simethicone	Riopan
+Hydrotalcite	هيدروتالسيت	0		هيدروتالسيت
+Sodium Bicarbonate + Citric Acid	بيكربونات الصوديوم + حمض الستريك	1	Sodium Bicarbonate|Citric Acid	فوار
+Potassium Bicarbonate	بيكربونات البوتاسيوم	0		بيكربونات البوتاسيوم
+Citric Acid	حمض الستريك	0		حمض الستريك
+Dexpanthenol + Chlorhexidine	ديكسبانثينول + كلورهيكسيدين	1	Dexpanthenol|Chlorhexidine	Bepanthen Plus
+Silver Sulfadiazine + Chlorhexidine	سلفاديازين الفضة + كلورهيكسيدين	1	Silver Sulfadiazine|Chlorhexidine	سلفاديازين كلورهيكسيدين
+Bacitracin + Neomycin + Polymyxin B	باسيتراسين + نيوميسين + بوليميكسين ب	1	Bacitracin|Neomycin|Polymyxin B	مضاد موضعي
+Lidocaine + Hydrocortisone	ليدوكائين + هيدروكورتيزون	1	Lidocaine|Hydrocortisone	بواسير
+Tribenoside + Lidocaine	تريبينوسيد + ليدوكائين	1	Tribenoside|Lidocaine	Procto-Glyvenol
+Fluocortolone + Lidocaine	فلوكورتولون + ليدوكائين	1	Fluocortolone|Lidocaine	Ultraproct
+Cinchocaine + Hydrocortisone	سينكوكائين + هيدروكورتيزون	1	Cinchocaine|Hydrocortisone	Proctosedyl
+Policresulen + Cinchocaine	بوليكريسولين + سينكوكائين	1	Policresulen|Cinchocaine	Faktu
+Diltiazem Topical	ديلتيازيم موضعي	0		ديلتيازيم
+Glyceryl Trinitrate Topical	نتروجليسرين موضعي	0		Rectogesic
+Metronidazole + Miconazole	ميترونيدازول + ميكونازول	1	Metronidazole|Miconazole	تحاميل مهبلية
+Metronidazole + Nystatin	ميترونيدازول + نيستاتين	1	Metronidazole|Nystatin	تحاميل مهبلية
+Clotrimazole + Betamethasone	كلوتريمازول + بيتاميثازون	1	Clotrimazole|Betamethasone	Lotrisone
+Miconazole + Hydrocortisone	ميكونازول + هيدروكورتيزون	1	Miconazole|Hydrocortisone	داكتاكورت
+Isoconazole Vaginal	أيزوكونازول مهبلي	0		Gyno-Travogen
+Lactic Acid Vaginal	حمض اللاكتيك مهبلي	0		حمض اللاكتيك
+Boric Acid Vaginal	حمض البوريك مهبلي	0		حمض البوريك
+Estriol Vaginal	إستريول مهبلي	0		Ovestin
+Estradiol Vaginal	إستراديول مهبلي	0		Vagifem
+Conjugated Estrogens	إستروجينات مقترنة	0		Premarin
+Bazedoxifene	بازيدوكسيفين	0		بازيدوكسيفين
+Progestogen	بروجستوجين	0		بروجستوجين
+Ethinylestradiol + Gestodene	إيثينيل إستراديول + جيستودين	1	Ethinylestradiol|Gestodene	Gynera
+Ethinylestradiol + Desogestrel	إيثينيل إستراديول + ديسوجيستريل	1	Ethinylestradiol|Desogestrel	Marvelon
+Ethinylestradiol + Norgestimate	إيثينيل إستراديول + نورجيستيمات	1	Ethinylestradiol|Norgestimate	Cilest
+Estradiol Valerate + Dienogest	إستراديول فاليرات + دينوجيست	1	Estradiol Valerate|Dienogest	Qlaira
+Estradiol + Norethisterone	إستراديول + نوريثيستيرون	1	Estradiol|Norethisterone	Activelle
+Estradiol + Dydrogesterone	إستراديول + ديدروجيستيرون	1	Estradiol|Dydrogesterone	Femoston
+Cyproterone Acetate	أسيتات السيبروتيرون	0		Androcur
+Finasteride 5mg	فيناستيرايد	0		Proscar
+Bupivacaine Liposomal	بوبيفاكائين ليبوسومي	0		Exparel
+Tizanidine HCl	تيزانيدين هيدروكلوريد	0		Sirdalud
+Tolperisone HCl	تولبيريسون هيدروكلوريد	0		Mydocalm
+Pramipexole ER	براميبكسول ممتد المفعول	0		Sifrol ER
+Memantine + Donepezil	ميمانتين + دونيبيزيل	1	Memantine|Donepezil	Namzaric
+Carbidopa + Levodopa + Entacapone	كاربيدوبا + ليفودوبا + إنتاكابون	1	Carbidopa|Levodopa|Entacapone	Stalevo
+Safinamide	سافيناميد	0		Xadago
+Opicapone	أوبيكابون	0		Ongentys
+Apomorphine	أبومورفين	0		Apomorphine
+Rotigotine	روتيجوتين	0		Neupro
+Tetrabenazine	تيترابينازين	0		Xenazine
+Deutetrabenazine	ديوتيترابينازين	0		Austedo
+Valbenazine	فالبينازين	0		Ingrezza
+Dalfampridine	دالفامبريدين	0		Ampyra
+Cannabidiol	كانابيديول	0		Epidiolex
+Perampanel	بيرامبانيل	0		Fycompa
+Cenobamate	سينوبامات	0		Xcopri
+Rufinamide	روفيناميد	0		Inovelon
+Eslicarbazepine	إسليكاربامازيبين	0		Zebinix
+Tiagabine	تياجابين	0		تياجابين
+Felbamate	فيلبامات	0		فيلبامات
+Primidone	بريميدون	0		Mysoline
+Stiripentol	ستيريبينتول	0		Diacomit
+Pitolisant	بيتوليسانت	0		Wakix
+Solriamfetol	سولريامفيتول	0		Sunosi
+Armodafinil	أرمودافينيل	0		Nuvigil
+Lisdexamfetamine	ليسديكسامفيتامين	0		Vyvanse
+Guanfacine	جوانفاسين	0		Intuniv
+Brexpiprazole	بريكسبيبرازول	0		Rexulti
+Cariprazine	كاريبرازين	0		Vraylar
+Lurasidone	لوراسيدون	0		Latuda
+Asenapine	أسينابين	0		Saphris
+Iloperidone	إيلوبيريدون	0		Fanapt
+Pimavanserin	بيمافانسيرين	0		Nuplazid
+Loxapine	لوكسابين	0		لوكسابين
+Perphenazine	بيرفينازين	0		بيرفينازين
+Trifluoperazine	تريفلوبيرازين	0		Stelazine
+Thioridazine	ثيوريدازين	0		ثيوريدازين
+Zuclopenthixol	زكلوبينثيكسول	0		Clopixol
+Flupentixol	فلوبينتيكسول	0		Fluanxol
+Flupentixol + Melitracen	فلوبينتيكسول + ميليتراسين	1	Flupentixol|Melitracen	Deanxit,ديانكسيت
+Moclobemide	موكلوبميد	0		Aurorix
+Phenelzine	فينيلزين	0		Nardil
+Tranylcypromine	ترانيلسيبرومين	0		Parnate
+Reboxetine	ريبوكسيتين	0		Edronax
+Milnacipran	ميلناسيبران	0		ميلناسيبران
+Levomilnacipran	ليفوميلناسيبران	0		ليفوميلناسيبران
+Doxepin	دوكسيبين	0		دوكسيبين
+Maprotiline	مابروتيلين	0		Ludiomil
+Mianserin	ميانسرين	0		ميانسرين
+Trimipramine	تريميبرامين	0		تريميبرامين
+Desipramine	ديسيبرامين	0		ديسيبرامين
+Lofepramine	لوفيبرامين	0		لوفيبرامين
+Tianeptine	تيانيبتين	0		Stablon
+Esketamine	إسكيتامين	0		Spravato
+Doxapram	دوكسابرام	0		دوكسابرام
+Bremelanotide	بريميلانوتيد	0		بريميلانوتيد
+Flibanserin	فليبانسيرين	0		فليبانسيرين
+Darifenacin	داريفيناسين	0		Enablex
+Fesoterodine	فيسوتيرودين	0		Toviaz
+Propiverine	بروبيفيرين	0		Mictonorm
+Flavoxate	فلافوكسات	0		Urispas
+Vibegron	فيبيجرون	0		Gemtesa
+Imidafenacin	إيميدافيناسين	0		إيميدافيناسين
+Sildenafil + Dapoxetine	سيلدينافيل + دابوكستين	1	Sildenafil|Dapoxetine	سيلدينافيل دابوكستين
+Tadalafil + Finasteride	تادالافيل + فيناستيرايد	1	Tadalafil|Finasteride	تادالافيل فيناستيرايد
+Aliskiren + Amlodipine	أليسكيرين + أملوديبين	1	Aliskiren|Amlodipine	أليسكيرين أملوديبين
+Aliskiren + Hydrochlorothiazide	أليسكيرين + هيدروكلوروثيازيد	1	Aliskiren|Hydrochlorothiazide	أليسكيرين HCTZ
+Nebivolol + Hydrochlorothiazide	نيبيفولول + هيدروكلوروثيازيد	1	Nebivolol|Hydrochlorothiazide	Nebilet Plus
+Atenolol + Chlorthalidone	أتينولول + كلورثاليدون	1	Atenolol|Chlorthalidone	Tenoretic
+Atenolol + Nifedipine	أتينولول + نيفيديبين	1	Atenolol|Nifedipine	أتينولول نيفيديبين
+Metoprolol + Hydrochlorothiazide	ميتوبرولول + هيدروكلوروثيازيد	1	Metoprolol|Hydrochlorothiazide	ميتوبرولول HCTZ
+Amiloride + Hydrochlorothiazide	أميلوريد + هيدروكلوروثيازيد	1	Amiloride|Hydrochlorothiazide	Moduretic
+Spironolactone + Furosemide	سبيرونولاكتون + فوروسيميد	1	Spironolactone|Furosemide	Lasilactone
+Triamterene + Hydrochlorothiazide	تريامتيرين + هيدروكلوروثيازيد	1	Triamterene|Hydrochlorothiazide	Dyazide
+Azilsartan + Chlorthalidone	أزيلسارتان + كلورثاليدون	1	Azilsartan|Chlorthalidone	Edarbyclor
+Olmesartan + Amlodipine + Hydrochlorothiazide	أولميسارتان + أملوديبين + هيدروكلوروثيازيد	1	Olmesartan|Amlodipine|Hydrochlorothiazide	Tribenzor
+Telmisartan + Amlodipine + Hydrochlorothiazide	تلميسارتان + أملوديبين + هيدروكلوروثيازيد	1	Telmisartan|Amlodipine|Hydrochlorothiazide	تلميسارتان أملوديبين HCTZ
+Candesartan + Amlodipine	كانديسارتان + أملوديبين	1	Candesartan|Amlodipine	كانديسارتان أملوديبين
+Irbesartan + Amlodipine	إيربيسارتان + أملوديبين	1	Irbesartan|Amlodipine	Aprovasc
+Valsartan + Nebivolol	فالسارتان + نيبيفولول	1	Valsartan|Nebivolol	Byvalson
+Ramipril + Amlodipine	راميبريل + أملوديبين	1	Ramipril|Amlodipine	راميبريل أملوديبين
+Ramipril + Felodipine	راميبريل + فيلوديبين	1	Ramipril|Felodipine	Triapin
+Enalapril + Lercanidipine	إنالابريل + ليركانيديبين	1	Enalapril|Lercanidipine	Zanipress
+Trandolapril + Verapamil	تراندولابريل + فيراباميل	1	Trandolapril|Verapamil	Tarka
+Isosorbide Dinitrate + Hydralazine	أيزوسوربيد + هيدرالازين	1	Isosorbide Dinitrate|Hydralazine	BiDil
+Aspirin + Dipyridamole	أسبرين + ديبيريدامول	1	Aspirin|Dipyridamole	Aggrenox
+Aspirin + Atorvastatin + Ramipril	أسبرين + أتورفاستاتين + راميبريل	1	Aspirin|Atorvastatin|Ramipril	Trinomia
+Fenofibrate + Simvastatin	فينوفيبرات + سيمفاستاتين	1	Fenofibrate|Simvastatin	Cholib
+Fenofibrate + Rosuvastatin	فينوفيبرات + روسوفاستاتين	1	Fenofibrate|Rosuvastatin	فينوفيبرات روسوفاستاتين
+Bempedoic Acid	حمض البيمبيدويك	0		Nexletol
+Icosapent Ethyl	إيكوسابنت إيثيل	0		Vascepa
+Nicotinic Acid	حمض النيكوتينيك	0		Niacin
+Cangrelor	كانجريلور	0		Kengreal
+Eptifibatide	إبتيفيباتيد	0		Integrilin
+Tirofiban	تيروفيبان	0		Aggrastat
+Abciximab	أبسيكسيماب	0		ReoPro
+Argatroban	أرجاتروبان	0		أرجاتروبان
+Bivalirudin	بيفاليرودين	0		Angiomax
+Danaparoid	دانابارويد	0		دانابارويد
+Urokinase	يوروكيناز	0		يوروكيناز
+Reteplase	ريتيبلاز	0		ريتيبلاز
+Idarucizumab	إيداروسيزوماب	0		Praxbind
+Andexanet Alfa	أنديكسانيت ألفا	0		Andexxa
+Vericiguat	فيريسيجوات	0		Verquvo
+Mavacamten	مافاكامتين	0		Camzyos
+Tafamidis	تافاميديس	0		Vyndaqel
+Ranolazine ER	رانولازين ممتد المفعول	0		رانولازين
+Dronedarone	درونيدارون	0		Multaq
+Ibutilide	إيبوتيليد	0		إيبوتيليد
+Dofetilide	دوفيتيليد	0		دوفيتيليد
+Procainamide	بروكايناميد	0		بروكايناميد
+Disopyramide	ديسوبيراميد	0		ديسوبيراميد
+Mexiletine	ميكسيليتين	0		ميكسيليتين
+Vernakalant	فيرناكالانت	0		فيرناكالانت
+Isoprenaline	أيزوبرينالين	0		Isoproterenol
+Ephedrine	إيفيدرين	0		إيفيدرين
+Etilefrine	إيتيليفرين	0		Effortil,إيفورتيل
+Midodrine	ميدودرين	0		Gutron
+Droxidopa	دروكسيدوبا	0		دروكسيدوبا
+Angiotensin II	أنجيوتنسين 2	0		Giapreza
+Vasopressin	فازوبريسين	0		فازوبريسين
+Levosimendan	ليفوسيميندان	0		Simdax
+Enoximone	إينوكسيمون	0		إينوكسيمون
+Amrinone	أمرينون	0		أمرينون
+Phentolamine	فينتولامين	0		فينتولامين
+Phenoxybenzamine	فينوكسي بنزامين	0		فينوكسي بنزامين
+Esmolol HCl	إسمولول هيدروكلوريد	0		Brevibloc
+Acebutolol	أسيبيوتولول	0		أسيبيوتولول
+Pindolol	بيندولول	0		بيندولول
+Oxprenolol	أوكسبرينولول	0		أوكسبرينولول
+Carteolol Systemic	كارتيولول	0		كارتيولول
+Betaxolol Systemic	بيتاكسولول	0		بيتاكسولول
+Clevidipine	كليفيديبين	0		كليفيديبين
+Isradipine	إيسراديبين	0		إيسراديبين
+Nisoldipine	نيسولديبين	0		نيسولديبين
+Barnidipine	بارنيديبين	0		بارنيديبين
+Manidipine	مانيديبين	0		مانيديبين
+Nitrendipine	نيترينديبين	0		نيترينديبين
+Cilnidipine	سيلنيديبين	0		سيلنيديبين
+Cilazapril	سيلازابريل	0		سيلازابريل
+Moexipril	مويكسيبريل	0		مويكسيبريل
+Zofenopril	زوفينوبريل	0		زوفينوبريل
+Spirapril	سبيرابريل	0		سبيرابريل
+Fimasartan	فيماسارتان	0		فيماسارتان
+Torsemide ER	تورسيميد ممتد المفعول	0		تورسيميد
+Ethacrynic Acid	حمض الإيثاكرينيك	0		إيثاكرينيك
+Bendroflumethiazide	بيندروفلوميثيازيد	0		بيندروفلوميثيازيد
+Xipamide	زيباميد	0		زيباميد
+Canrenone	كانرينون	0		كانرينون
+Finerenone	فينيرينون	0		Kerendia
+Naftidrofuryl	نافتيدروفوريل	0		Praxilene
+Sulodexide	سولوديكسيد	0		Vessel Due F
+Rutoside	روتوسيد	0		روتوسيد
+Troxerutin	تروكسيروتين	0		تروكسيروتين
+Escin	إيسين	0		Reparil
+Heparinoid	هيبارينويد	0		Hirudoid
+Sotagliflozin	سوتاجليفلوزين	0		سوتاجليفلوزين
+Bexagliflozin	بيكساجليفلوزين	0		بيكساجليفلوزين
+Ipragliflozin	إيبراجليفلوزين	0		إيبراجليفلوزين
+Luseogliflozin	لوسيوجليفلوزين	0		لوسيوجليفلوزين
+Tofogliflozin	توفوجليفلوزين	0		توفوجليفلوزين
+Gemigliptin	جيميجليبتين	0		جيميجليبتين
+Teneligliptin	تينيليغليبتين	0		تينيليغليبتين
+Omarigliptin	أوماريجليبتين	0		أوماريجليبتين
+Trelagliptin	تريلاجليبتين	0		تريلاجليبتين
+Anagliptin	أناجليبتين	0		أناجليبتين
+Evogliptin	إيفوجليبتين	0		إيفوجليبتين
+Miglitol	ميجليتول	0		ميجليتول
+Voglibose	فوجليبوز	0		فوجليبوز
+Bromocriptine QR	بروموكريبتين للسكري	0		Cycloset
+Pramlintide	براملينتيد	0		Symlin
+Lixisenatide	ليكسيسيناتيد	0		Adlyxin
+Insulin Degludec + Liraglutide	إنسولين ديجلوديك + ليراجلوتيد	1	Insulin Degludec|Liraglutide	Xultophy
+Insulin Glargine + Lixisenatide	إنسولين جلارجين + ليكسيسيناتيد	1	Insulin Glargine|Lixisenatide	Suliqua
+Insulin Degludec + Insulin Aspart	إنسولين ديجلوديك + أسبارت	1	Insulin Degludec|Insulin Aspart	Ryzodeg
+Insulin Lispro Mix 25/75	إنسولين ليسبرو مخلوط 25/75	1	Insulin Lispro|Insulin Lispro Protamine	Humalog Mix 25
+Insulin Aspart Mix 30/70	إنسولين أسبارت مخلوط 30/70	1	Insulin Aspart|Insulin Aspart Protamine	NovoMix 30
+Glimepiride + Metformin	جليميبرايد + ميتفورمين	1	Glimepiride|Metformin	Amaryl M
+Gliclazide + Metformin	جليكلازيد + ميتفورمين	1	Gliclazide|Metformin	جليكلازيد ميتفورمين
+Glibenclamide + Metformin	جليبنكلاميد + ميتفورمين	1	Glibenclamide|Metformin	Glucovance
+Pioglitazone + Metformin	بيوجليتازون + ميتفورمين	1	Pioglitazone|Metformin	Competact
+Pioglitazone + Glimepiride	بيوجليتازون + جليميبرايد	1	Pioglitazone|Glimepiride	Duetact
+Empagliflozin + Linagliptin	إمباجليفلوزين + ليناجليبتين	1	Empagliflozin|Linagliptin	Glyxambi
+Dapagliflozin + Saxagliptin	داباجليفلوزين + ساكساجليبتين	1	Dapagliflozin|Saxagliptin	Qtern
+Empagliflozin + Linagliptin + Metformin	إمباجليفلوزين + ليناجليبتين + ميتفورمين	1	Empagliflozin|Linagliptin|Metformin	Trijardy XR
+Dapagliflozin + Saxagliptin + Metformin	داباجليفلوزين + ساكساجليبتين + ميتفورمين	1	Dapagliflozin|Saxagliptin|Metformin	Qternmet XR
+Canagliflozin + Metformin	كاناجليفلوزين + ميتفورمين	1	Canagliflozin|Metformin	Vokanamet
+Sitagliptin + Ertugliflozin	سيتاجليبتين + إرتوجليفلوزين	1	Sitagliptin|Ertugliflozin	Steglujan
+Ertugliflozin + Metformin	إرتوجليفلوزين + ميتفورمين	1	Ertugliflozin|Metformin	Segluromet
+Orlistat	أورليستات	0		Xenical,زينيكال
+Liraglutide 3mg	ليراجلوتيد لإنقاص الوزن	0		Saxenda
+Naltrexone + Bupropion	نالتريكسون + بوبروبيون	1	Naltrexone|Bupropion	Contrave
+Phentermine + Topiramate	فينتيرمين + توبيرامات	1	Phentermine|Topiramate	Qsymia
+Setmelanotide	سيتميلانوتيد	0		سيتميلانوتيد
+Teplizumab	تيبليزوماب	0		Tzield
